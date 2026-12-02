@@ -29,6 +29,10 @@ const {
     stopService,
     partialService,
     getValueFromService,
+    getPermissionsFromService,
+    setPermissionsInService,
+    getServiceCalls,
+    resetServiceCalls,
 } = imports.utils;
 
 setup();
@@ -1022,12 +1026,12 @@ describe('Model', function() {
         permissionsDefault.set_property('portals_location', portalState.ALLOWED);
 
         GLib.timeout_add(GLib.PRIORITY_HIGH, delay + 1, () => {
-            expect(getValueFromService('background', 'background', 'yes', _basicAppId)).toBe(true);
-            expect(getValueFromService('notifications', 'notification', 'yes', _basicAppId)).toBe(true);
-            expect(getValueFromService('devices', 'microphone', 'yes', _basicAppId)).toBe(true);
-            expect(getValueFromService('devices', 'speakers', 'yes', _basicAppId)).toBe(true);
-            expect(getValueFromService('devices', 'camera', 'yes', _basicAppId)).toBe(true);
-            expect(getValueFromService('location', 'location', 'EXACT', _basicAppId)).toBe(true);
+            expect(getValueFromService('background', 'background', ['yes'], _basicAppId)).toBe(true);
+            expect(getValueFromService('notifications', 'notification', ['yes'], _basicAppId)).toBe(true);
+            expect(getValueFromService('devices', 'microphone', ['yes'], _basicAppId)).toBe(true);
+            expect(getValueFromService('devices', 'speakers', ['yes'], _basicAppId)).toBe(true);
+            expect(getValueFromService('devices', 'camera', ['yes'], _basicAppId)).toBe(true);
+            expect(getValueFromService('location', 'location', ['EXACT', '0'], _basicAppId)).toBe(true);
 
             done();
             return GLib.SOURCE_REMOVE;
@@ -1069,12 +1073,12 @@ describe('Model', function() {
         permissionsDefault.set_property('portals_location', portalState.ALLOWED);
 
         GLib.timeout_add(GLib.PRIORITY_HIGH, delay + 1, () => {
-            expect(getValueFromService('background', 'background', 'yes', _overridenAppId)).toBe(true);
-            expect(getValueFromService('notifications', 'notification', 'yes', _overridenAppId)).toBe(true);
-            expect(getValueFromService('devices', 'microphone', 'yes', _overridenAppId)).toBe(true);
-            expect(getValueFromService('devices', 'speakers', 'yes', _overridenAppId)).toBe(true);
-            expect(getValueFromService('devices', 'camera', 'yes', _overridenAppId)).toBe(true);
-            expect(getValueFromService('location', 'location', 'EXACT', _overridenAppId)).toBe(true);
+            expect(getValueFromService('background', 'background', ['yes'], _overridenAppId)).toBe(true);
+            expect(getValueFromService('notifications', 'notification', ['yes'], _overridenAppId)).toBe(true);
+            expect(getValueFromService('devices', 'microphone', ['yes'], _overridenAppId)).toBe(true);
+            expect(getValueFromService('devices', 'speakers', ['yes'], _overridenAppId)).toBe(true);
+            expect(getValueFromService('devices', 'camera', ['yes'], _overridenAppId)).toBe(true);
+            expect(getValueFromService('location', 'location', ['EXACT', '0'], _overridenAppId)).toBe(true);
 
             permissionsDefault.reset();
 
@@ -1087,12 +1091,12 @@ describe('Model', function() {
 
             permissionsDefault.undo();
 
-            expect(getValueFromService('background', 'background', 'yes', _overridenAppId)).toBe(true);
-            expect(getValueFromService('notifications', 'notification', 'yes', _overridenAppId)).toBe(true);
-            expect(getValueFromService('devices', 'microphone', 'yes', _overridenAppId)).toBe(true);
-            expect(getValueFromService('devices', 'speakers', 'yes', _overridenAppId)).toBe(true);
-            expect(getValueFromService('devices', 'camera', 'yes', _overridenAppId)).toBe(true);
-            expect(getValueFromService('location', 'location', 'EXACT', _overridenAppId)).toBe(true);
+            expect(getValueFromService('background', 'background', ['yes'], _overridenAppId)).toBe(true);
+            expect(getValueFromService('notifications', 'notification', ['yes'], _overridenAppId)).toBe(true);
+            expect(getValueFromService('devices', 'microphone', ['yes'], _overridenAppId)).toBe(true);
+            expect(getValueFromService('devices', 'speakers', ['yes'], _overridenAppId)).toBe(true);
+            expect(getValueFromService('devices', 'camera', ['yes'], _overridenAppId)).toBe(true);
+            expect(getValueFromService('location', 'location', ['EXACT', '0'], _overridenAppId)).toBe(true);
 
             done();
             return GLib.SOURCE_REMOVE;
@@ -1106,6 +1110,219 @@ describe('Model', function() {
 
         expect(permissionsDefault.portals_background).toBe(portalState.UNSET);
         expect(getValueFromService('background', 'background', null, _reduceAppId)).toBe(true);
+    });
+
+    describe('portal record preservation', function() {
+        beforeEach(function() {
+            GLib.setenv('FLATPAK_USER_DIR', _tmp, true);
+
+            permissionsDefault.appId = _reduceAppId;
+            permissionsDefault.reset();
+            permissionsDefault.appId = _basicAppId;
+            permissionsDefault.reset();
+            resetServiceCalls();
+        });
+
+        function _afterUpdate(check, done = null) {
+            GLib.timeout_add(GLib.PRIORITY_HIGH, delay + 1, () => {
+                check();
+                if (done !== null)
+                    done();
+                return GLib.SOURCE_REMOVE;
+            });
+
+            update();
+        }
+
+        [
+            ['filesystem', 'filesystems-other', '/tmp/portal-test:ro'],
+            ['socket', 'sockets-x11', false],
+            ['environment', 'variables', 'TEST=portal-test'],
+        ].forEach(([description, property, value]) => {
+            it(`preserves complete portal records after a ${description} edit`, function(done) {
+                setPermissionsInService('location', 'location', _basicAppId, ['EXACT', '123456']);
+                setPermissionsInService('background', 'background', _basicAppId, ['yes', 'extra']);
+                permissionsDefault.appId = _basicAppId;
+                resetServiceCalls();
+
+                permissionsDefault.set_property(property, value);
+
+                _afterUpdate(() => {
+                    expect(getValueFromService('location', 'location', ['EXACT', '123456'], _basicAppId)).toBe(true);
+                    expect(getValueFromService('background', 'background', ['yes', 'extra'], _basicAppId)).toBe(true);
+                    expect(getServiceCalls()).toEqual([]);
+                    expect(permissionsDefault.portals_location).toBe(portalState.ALLOWED);
+                    expect(permissionsDefault.portals_background).toBe(portalState.ALLOWED);
+                    expect(portalsDefault.changed()).toBe(true);
+                }, done);
+            });
+        });
+
+        [
+            ['NONE'],
+            ['NONE', '123456'],
+            [],
+        ].forEach(permissions => {
+            it(`preserves a denied location record ${JSON.stringify(permissions)}`, function(done) {
+                setPermissionsInService('location', 'location', _basicAppId, permissions);
+                setPermissionsInService('background', 'background', _basicAppId, ['no', 'extra']);
+                permissionsDefault.appId = _basicAppId;
+                resetServiceCalls();
+
+                permissionsDefault.set_property('sockets-x11', false);
+
+                _afterUpdate(() => {
+                    expect(getValueFromService('location', 'location', permissions, _basicAppId)).toBe(true);
+                    expect(getValueFromService('background', 'background', ['no', 'extra'], _basicAppId)).toBe(true);
+                    expect(getServiceCalls()).toEqual([]);
+                    expect(permissionsDefault.portals_location).toBe(portalState.DISALLOWED);
+                    expect(permissionsDefault.portals_background).toBe(portalState.DISALLOWED);
+                }, done);
+            });
+        });
+
+        it('leaves absent portal records unset after an unrelated edit', function(done) {
+            permissionsDefault.set_property('sockets-x11', false);
+
+            _afterUpdate(() => {
+                expect(getPermissionsFromService('location', 'location', _basicAppId)).toBe(null);
+                expect(getServiceCalls()).toEqual([]);
+                expect(permissionsDefault.portals_location).toBe(portalState.UNSET);
+                expect(portalsDefault.changed()).toBe(false);
+            }, done);
+        });
+
+        it('writes deliberate location toggles off and back on', function(done) {
+            setPermissionsInService('location', 'location', _basicAppId, ['EXACT', '123456']);
+            permissionsDefault.appId = _basicAppId;
+            resetServiceCalls();
+
+            permissionsDefault.set_property('portals-location', portalState.DISALLOWED);
+
+            _afterUpdate(() => {
+                expect(getValueFromService('location', 'location', ['NONE', '0'], _basicAppId)).toBe(true);
+                expect(getServiceCalls()).toEqual([
+                    ['SetPermission', 'location', 'location', _basicAppId, ['NONE', '0']],
+                ]);
+
+                permissionsDefault.set_property('portals-location', portalState.ALLOWED);
+
+                _afterUpdate(() => {
+                    expect(getValueFromService('location', 'location', ['EXACT', '0'], _basicAppId)).toBe(true);
+                    expect(getServiceCalls()).toEqual([
+                        ['SetPermission', 'location', 'location', _basicAppId, ['NONE', '0']],
+                        ['SetPermission', 'location', 'location', _basicAppId, ['EXACT', '0']],
+                    ]);
+                    expect(permissionsDefault.portals_location).toBe(portalState.ALLOWED);
+                }, done);
+            });
+        });
+
+        it('deletes an explicitly unset record without touching another application', function(done) {
+            setPermissionsInService('location', 'location', _basicAppId, ['EXACT', '123456']);
+            setPermissionsInService('location', 'location', _reduceAppId, ['NONE', '654321']);
+            permissionsDefault.appId = _basicAppId;
+            resetServiceCalls();
+
+            permissionsDefault.set_property('portals-location', portalState.UNSET);
+
+            _afterUpdate(() => {
+                expect(getPermissionsFromService('location', 'location', _basicAppId)).toBe(null);
+                expect(getValueFromService('location', 'location', ['NONE', '654321'], _reduceAppId)).toBe(true);
+                expect(getServiceCalls()).toEqual([
+                    ['DeletePermission', 'location', 'location', _basicAppId, []],
+                ]);
+                expect(permissionsDefault.portals_location).toBe(portalState.UNSET);
+            }, done);
+        });
+
+        it('restores complete allowed and denied records after reset and undo', function(done) {
+            setPermissionsInService('location', 'location', _basicAppId, ['EXACT', '123456']);
+            setPermissionsInService('background', 'background', _basicAppId, ['no', 'extra']);
+            setPermissionsInService('location', 'location', _reduceAppId, ['NONE', '654321']);
+            permissionsDefault.appId = _basicAppId;
+            resetServiceCalls();
+
+            permissionsDefault.reset();
+
+            expect(getPermissionsFromService('location', 'location', _basicAppId)).toBe(null);
+            expect(getPermissionsFromService('background', 'background', _basicAppId)).toBe(null);
+            expect(permissionsDefault.portals_location).toBe(portalState.UNSET);
+            expect(permissionsDefault.portals_background).toBe(portalState.UNSET);
+            expect(portalsDefault.changed()).toBe(false);
+            expect(getServiceCalls().filter(([method]) => method === 'DeletePermission')).toEqual([
+                ['DeletePermission', 'background', 'background', _basicAppId, []],
+                ['DeletePermission', 'location', 'location', _basicAppId, []],
+            ]);
+
+            resetServiceCalls();
+            permissionsDefault.undo();
+
+            expect(getValueFromService('location', 'location', ['EXACT', '123456'], _basicAppId)).toBe(true);
+            expect(getValueFromService('background', 'background', ['no', 'extra'], _basicAppId)).toBe(true);
+            expect(getValueFromService('location', 'location', ['NONE', '654321'], _reduceAppId)).toBe(true);
+            expect(permissionsDefault.portals_location).toBe(portalState.ALLOWED);
+            expect(permissionsDefault.portals_background).toBe(portalState.DISALLOWED);
+            expect(portalsDefault.changed()).toBe(true);
+            expect(getServiceCalls()).toEqual([
+                ['SetPermission', 'background', 'background', _basicAppId, ['no', 'extra']],
+                ['SetPermission', 'location', 'location', _basicAppId, ['EXACT', '123456']],
+            ]);
+
+            resetServiceCalls();
+            permissionsDefault.set_property('sockets-x11', false);
+
+            _afterUpdate(() => {
+                expect(getValueFromService('location', 'location', ['EXACT', '123456'], _basicAppId)).toBe(true);
+                expect(getServiceCalls()).toEqual([]);
+            }, done);
+        });
+
+        it('keeps application portal records independent of global file overrides', function(done) {
+            setPermissionsInService('location', 'location', _basicAppId, ['EXACT', '123456']);
+            setPermissionsInService('location', 'location', _reduceAppId, ['NONE', '654321']);
+            permissionsDefault.appId = 'global';
+            expect(permissionsDefault.portals_location).toBe(portalState.UNSET);
+            resetServiceCalls();
+
+            permissionsDefault.set_property('sockets-x11', true);
+
+            _afterUpdate(() => {
+                expect(getValueFromService('location', 'location', ['EXACT', '123456'], _basicAppId)).toBe(true);
+                expect(getValueFromService('location', 'location', ['NONE', '654321'], _reduceAppId)).toBe(true);
+                expect(getPermissionsFromService('location', 'location', 'global')).toBe(null);
+                expect(getServiceCalls()).toEqual([]);
+
+                permissionsDefault.appId = _basicAppId;
+                expect(permissionsDefault.portals_location).toBe(portalState.ALLOWED);
+                expect(permissionsDefault.sockets_x11).toBe(true);
+                permissionsDefault.set_property('sockets-x11', false);
+
+                _afterUpdate(() => {
+                    permissionsDefault.appId = _basicAppId;
+                    expect(permissionsDefault.sockets_x11).toBe(false);
+                    expect(permissionsDefault.portals_location).toBe(portalState.ALLOWED);
+                    permissionsDefault.appId = _reduceAppId;
+                    expect(permissionsDefault.sockets_x11).toBe(true);
+                    expect(permissionsDefault.portals_location).toBe(portalState.DISALLOWED);
+                    expect(getValueFromService('location', 'location', ['EXACT', '123456'], _basicAppId)).toBe(true);
+                    expect(getValueFromService('location', 'location', ['NONE', '654321'], _reduceAppId)).toBe(true);
+                    expect(getServiceCalls()).toEqual([]);
+                }, done);
+            });
+        });
+
+        it('does not write after a previously supported portal lookup fails', function() {
+            setPermissionsInService('location', 'location', _basicAppId, ['EXACT', '123456']);
+            permissionsDefault.appId = _basicAppId;
+            resetServiceCalls();
+            spyOn(portalsDefault, 'safeLookUp').and.returnValue([null]);
+
+            portalsDefault.updateFromProxyProperty('portals-location', portalState.DISALLOWED);
+
+            expect(getServiceCalls()).toEqual([]);
+            expect(getValueFromService('location', 'location', ['EXACT', '123456'], _basicAppId)).toBe(true);
+        });
     });
 
     it('handles portals with partial tables on permission store', function() {
