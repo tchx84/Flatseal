@@ -17,7 +17,8 @@ row .status {
 row .status.user {
     color: @accent_color;
 }
-row .status.global {
+row .status.global,
+row .inherited {
     color: @insensitive_fg_color;
 }
 

@@ -1425,6 +1425,100 @@ describe('Model', function() {
         update();
     });
 
+    it('allows global overridden explicitly', function() {
+        GLib.setenv('FLATPAK_USER_DIR', _tmp, true);
+        permissionsDefault.appId = 'global';
+
+        permissionsDefault.setOverride('sockets-x11', 'allowed');
+
+        expect(permissionsDefault.sockets_x11).toBe(true);
+        expect(permissionsDefault.sockets_x11_status).toEqual('user');
+        expect(has(_globalOverride, 'Context', 'sockets', 'x11')).toBe(true);
+        expect(hasInTotal(_globalOverride)).toEqual(1);
+    });
+
+    it('denies global overridden explicitly', function() {
+        GLib.setenv('FLATPAK_USER_DIR', _tmp, true);
+        permissionsDefault.appId = 'global';
+
+        permissionsDefault.setOverride('sockets-x11', 'allowed');
+        permissionsDefault.setOverride('sockets-x11', 'denied');
+
+        expect(permissionsDefault.sockets_x11).toBe(false);
+        expect(permissionsDefault.sockets_x11_status).toEqual('user');
+        expect(has(_globalOverride, 'Context', 'sockets', 'x11')).toBe(false);
+        expect(has(_globalOverride, 'Context', 'sockets', '!x11')).toBe(true);
+        expect(hasInTotal(_globalOverride)).toEqual(1);
+    });
+
+    it('removes denied global overridden', function() {
+        const source = Gio.File.new_for_path(_globalNegatedOverride);
+        const destination = Gio.File.new_for_path(_globalOverride);
+        source.copy(destination, Gio.FileCopyFlags.NONE, null, null);
+
+        GLib.setenv('FLATPAK_USER_DIR', _tmp, true);
+        permissionsDefault.appId = 'global';
+
+        expect(permissionsDefault.sockets_x11_status).toEqual('user');
+        permissionsDefault.setOverride('sockets-x11', 'default');
+
+        expect(permissionsDefault.sockets_x11).toBe(false);
+        expect(permissionsDefault.sockets_x11_status).toEqual('original');
+        expect(has(_globalOverride, 'Context', 'sockets', '!x11')).toBe(false);
+        expect(hasInTotal(_globalOverride)).toEqual(4);
+    });
+
+    it('allows explicitly what is denied globally', function() {
+        GLib.setenv('FLATPAK_USER_DIR', _global, true);
+        permissionsDefault.appId = _globalAppId;
+
+        expect(permissionsDefault.sockets_x11).toBe(false);
+        expect(permissionsDefault.sockets_x11_status).toEqual('global');
+        permissionsDefault.setOverride('sockets-x11', 'allowed');
+
+        expect(permissionsDefault.sockets_x11).toBe(true);
+        expect(permissionsDefault.sockets_x11_status).toEqual('user');
+        expect(has(_globalWithGlobalOverride, 'Context', 'sockets', 'x11')).toBe(true);
+        expect(hasInTotal(_globalWithGlobalOverride)).toEqual(1);
+    });
+
+    it('preserves explicit overrides matching the original', function(done) {
+        GLib.setenv('FLATPAK_USER_DIR', _global, true);
+        permissionsDefault.appId = _globalAppId;
+
+        expect(permissionsDefault.sockets_cups).toBe(true);
+        expect(permissionsDefault.sockets_cups_status).toEqual('original');
+        permissionsDefault.setOverride('sockets-cups', 'allowed');
+        permissionsDefault.set_property('shared-network', true);
+
+        GLib.timeout_add(GLib.PRIORITY_HIGH, delay + 1, () => {
+            expect(permissionsDefault.sockets_cups_status).toEqual('user');
+            expect(has(_globalWithGlobalOverride, 'Context', 'sockets', 'cups')).toBe(true);
+            expect(has(_globalWithGlobalOverride, 'Context', 'shared', 'network')).toBe(true);
+            expect(hasInTotal(_globalWithGlobalOverride)).toEqual(2);
+            done();
+            return GLib.SOURCE_REMOVE;
+        });
+
+        update();
+    });
+
+    it('restores inherited value when removing override', function() {
+        GLib.setenv('FLATPAK_USER_DIR', _global, true);
+        permissionsDefault.appId = _globalAppId;
+
+        permissionsDefault.setOverride('sockets-x11', 'allowed');
+        permissionsDefault.setOverride('sockets-cups', 'denied');
+        permissionsDefault.setOverride('sockets-x11', 'default');
+        permissionsDefault.setOverride('sockets-cups', 'default');
+
+        expect(permissionsDefault.sockets_x11).toBe(false);
+        expect(permissionsDefault.sockets_x11_status).toEqual('global');
+        expect(permissionsDefault.sockets_cups).toBe(true);
+        expect(permissionsDefault.sockets_cups_status).toEqual('original');
+        expect(GLib.access(_globalWithGlobalOverride, 0)).not.toEqual(0);
+    });
+
     it('handles weird interactions with reset mode', function(done) {
         GLib.setenv('FLATPAK_USER_DIR', _tmp, true);
         permissionsDefault.appId = _resetModeId;
