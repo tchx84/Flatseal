@@ -2,15 +2,60 @@
 <interface>
   <template class="FlatsealPermissionSwitchRow" parent="AdwActionRow">
     <property name="sensitive">False</property>
-    <property name="activatable-widget">content</property>
     <child>
       <object class="GtkBox" id="statusBox">
         <property name="valign">center</property>
       </object>
     </child>
     <child>
-      <object class="GtkSwitch" id="content">
+      <object class="GtkImage" id="inheritedIcon">
         <property name="valign">center</property>
+        <style>
+          <class name="inherited"/>
+        </style>
+      </object>
+    </child>
+    <child>
+      <object class="AdwToggleGroup" id="stateGroup">
+        <property name="valign">center</property>
+        <child>
+          <object class="AdwToggle">
+            <property name="name">allowed</property>
+            <property name="child">
+              <object class="GtkImage">
+                <property name="icon-name">object-select-symbolic</property>
+                <style>
+                  <class name="success"/>
+                </style>
+              </object>
+            </property>
+            <property name="tooltip" translatable="yes">Allowed</property>
+          </object>
+        </child>
+        <child>
+          <object class="AdwToggle">
+            <property name="name">denied</property>
+            <property name="child">
+              <object class="GtkImage">
+                <property name="icon-name">dialog-error-symbolic</property>
+                <style>
+                  <class name="error"/>
+                </style>
+              </object>
+            </property>
+            <property name="tooltip" translatable="yes">Denied</property>
+          </object>
+        </child>
+      </object>
+    </child>
+    <child>
+      <object class="GtkButton" id="clearButton">
+        <property name="valign">center</property>
+        <property name="icon-name">edit-clear-symbolic</property>
+        <property name="tooltip-text" translatable="yes">Reset to default</property>
+        <style>
+          <class name="flat"/>
+        </style>
       </object>
     </child>
   </template>
