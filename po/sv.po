@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-26 08:09-0300\n"
-"PO-Revision-Date: 2026-05-16 09:03+0200\n"
-"Last-Translator: Åke Engelbrektson <eson@svenskasprakfiler.se>\n"
+"PO-Revision-Date: 2026-12-06 13:05+0100\n"
+"Last-Translator: Daniel Nylander\n"
 "Language-Team: \n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
@@ -31,15 +31,15 @@ msgstr "En behörighetshanterare för Flatpak"
 
 #: data/com.github.tchx84.Flatseal.desktop.in:14
 msgid "seal;sandbox;override;"
-msgstr "seal;sandbox;undantag"
+msgstr "försegla;sandlåda;undantag;"
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:12
 msgid ""
 "Flatseal is a graphical utility to review and modify permissions from your "
 "Flatpak applications."
 msgstr ""
-"Flatseal är ett grafiskt verktyg för att granska och ändra grundläggande "
-"behörigheter för dina Flatpak-program."
+"Flatseal är ett grafiskt verktyg för att granska och ändra behörigheterna "
+"för dina Flatpak-program."
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:21
 msgid "The Flatseal main window"
@@ -61,7 +61,7 @@ msgstr "Martin Abente Lahaye"
 
 #: data/com.github.tchx84.Flatseal.gschema.xml:15
 msgid "Application ID that was last selected"
-msgstr "Applikations-ID som senast valdes"
+msgstr "Program-ID som senast valdes"
 
 #: src/models/applications.js:243 src/models/applications.js:310
 #: src/models/applications.js:311 src/models/applications.js:312
@@ -72,7 +72,7 @@ msgstr "Okänd"
 
 #: src/models/sessionBus.js:38 src/models/systemBus.js:37
 msgid "Talks"
-msgstr "Talar"
+msgstr "Talar med"
 
 #: src/models/sessionBus.js:45 src/models/systemBus.js:44
 msgid "Owns"
@@ -128,7 +128,7 @@ msgstr "Bluetooth"
 
 #: src/models/features.js:58
 msgid "Controller Area Network bus"
-msgstr "Controller Area Network bus"
+msgstr "CAN-buss"
 
 #: src/models/features.js:65
 msgid "Application Shared Memory"
@@ -156,8 +156,7 @@ msgstr "Alla användarfiler"
 
 #: src/models/filesystems.js:83 src/models/filesystemsOther.js:64
 msgid "List of filesystem subsets available to the application"
-msgstr ""
-"Lista över filsystemets undergrupper som är tillgängliga för programmet"
+msgstr "Lista över delar av filsystemet som programmet kan komma åt"
 
 #: src/models/filesystemsOther.js:39
 msgid "Other files"
@@ -165,7 +164,7 @@ msgstr "Andra filer"
 
 #: src/models/filesystemsOther.js:42
 msgid "e.g. ~/games:ro, xdg-pictures, etc"
-msgstr "t.ex. ~/games:ro, xdg-pictures, osv."
+msgstr "t.ex. ~/games:ro, xdg-pictures med mera"
 
 #: src/models/persistent.js:37
 msgid "Files"
@@ -177,7 +176,7 @@ msgstr "t.ex. .thunderbird"
 
 #: src/models/persistent.js:62
 msgid "List of homedir-relative paths created in the sandbox"
-msgstr "Lista över sökvägar, relativt hemkatalogen, som skapats i sandlådan"
+msgstr "Lista över sökvägar i sandlådan som är relativa till hemkatalogen"
 
 #: src/models/portals.js:118
 msgid "Background"
@@ -189,11 +188,11 @@ msgstr "Kan köras i bakgrunden"
 
 #: src/models/portals.js:128
 msgid "Notifications"
-msgstr "Avisering"
+msgstr "Aviseringar"
 
 #: src/models/portals.js:130
 msgid "Can send notifications"
-msgstr "Kan skicka avisering"
+msgstr "Kan skicka aviseringar"
 
 #: src/models/portals.js:138
 msgid "Microphone"
@@ -201,7 +200,7 @@ msgstr "Mikrofon"
 
 #: src/models/portals.js:140
 msgid "Can listen to your microphone"
-msgstr "Kan lyssna på din mikrofon"
+msgstr "Kan lyssna på ljud via mikrofonen"
 
 #: src/models/portals.js:148
 msgid "Speakers"
@@ -209,7 +208,7 @@ msgstr "Högtalare"
 
 #: src/models/portals.js:150
 msgid "Can play sounds to your speakers"
-msgstr "Kan spela upp ljud i dina högtalare"
+msgstr "Kan spela upp ljud via högtalarna"
 
 #: src/models/portals.js:158
 msgid "Camera"
@@ -217,7 +216,7 @@ msgstr "Kamera"
 
 #: src/models/portals.js:160
 msgid "Can record videos with your camera"
-msgstr "Kan spela in video med din kamera"
+msgstr "Kan spela in video med kameran"
 
 #: src/models/portals.js:168
 msgid "Location"
@@ -225,11 +224,11 @@ msgstr "Plats"
 
 #: src/models/portals.js:170
 msgid "Can access your location"
-msgstr "Har tillgång till din platsinformation"
+msgstr "Kan komma åt din platsinformation"
 
 #: src/models/portals.js:216
 msgid "List of resources selectively granted to the application"
-msgstr "Lista över resurser som selektivt tilldelats programmet"
+msgstr "Lista över resurser som programmet har fått selektiv åtkomst till"
 
 #: src/models/portals.js:256 src/widgets/permissionEntryRow.js:58
 #: src/widgets/permissionSwitchRow.js:43
@@ -238,11 +237,11 @@ msgstr "Stöds inte av den installerade Flatpak-versionen"
 
 #: src/models/portals.js:264
 msgid "Requires permission store version 2 or newer"
-msgstr "Kräver lagringsbehörighet version 2 eller senare"
+msgstr "Kräver version 2 eller senare av behörighetslagret"
 
 #: src/models/portals.js:272
 msgid "Portal data has not been set up yet"
-msgstr "Portdata har inte ställts in ännu"
+msgstr "Portaldata har inte konfigurerats ännu"
 
 #: src/models/shared.js:39
 msgid "Network"
@@ -250,7 +249,7 @@ msgstr "Nätverk"
 
 #: src/models/shared.js:46
 msgid "Inter-process communications"
-msgstr "Kommunikation mellan processer"
+msgstr "Interprocesskommunikation"
 
 #: src/models/shared.js:79
 msgid "List of subsystems shared with the host system"
@@ -258,31 +257,31 @@ msgstr "Lista över undersystem som delas med värdsystemet"
 
 #: src/models/sockets.js:37
 msgid "X11 windowing system"
-msgstr "X11 fönstersystem"
+msgstr "Fönstersystemet X11"
 
 #: src/models/sockets.js:44
 msgid "Wayland windowing system"
-msgstr "Wayland fönstersystem"
+msgstr "Fönstersystemet Wayland"
 
 #: src/models/sockets.js:51
 msgid "Fallback to X11 windowing system"
-msgstr "Fall tillbaka på X11 fönstersystem"
+msgstr "Använd X11-fönstersystemet som reserv"
 
 #: src/models/sockets.js:58
 msgid "PulseAudio sound server"
-msgstr "PulseAudio ljudserver"
+msgstr "PulseAudio-ljudserver"
 
 #: src/models/sockets.js:65
 msgid "D-Bus session bus"
-msgstr "D-Bus session bus"
+msgstr "D-Bus-sessionsbuss"
 
 #: src/models/sockets.js:72
 msgid "D-Bus system bus"
-msgstr "D-Bus system bus"
+msgstr "D-Bus-systembuss"
 
 #: src/models/sockets.js:79
 msgid "Secure Shell agent"
-msgstr "Secure Shell agent"
+msgstr "SSH-agent"
 
 #: src/models/sockets.js:86
 msgid "Smart cards"
@@ -298,30 +297,27 @@ msgstr "GPG-agentmappar"
 
 #: src/models/sockets.js:107
 msgid "Inherit Wayland socket"
-msgstr "Ärv Wayland-socket"
+msgstr "Ärv Wayland-uttaget"
 
 #: src/models/sockets.js:132
 msgid "List of well-known sockets available in the sandbox"
-msgstr "Lista över välkända uttag som finns i sandlådan"
+msgstr "Lista över välkända uttag som är tillgängliga i sandlådan"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "USB-enheter"
+msgstr "Tillåtna enheter"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "t.ex. vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "USB-enheter"
+msgstr "Blockerade enheter"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "Lista över enheter som är tillgängliga i sandlådan"
+msgstr "Lista över USB-enheter som är tillgängliga via portalen"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -333,7 +329,7 @@ msgstr "t.ex. GTK_DEBUG=interactive"
 
 #: src/models/variables.js:73
 msgid "List of variables exported to the application"
-msgstr "Lista över varibler som som exporterats till programmet"
+msgstr "Lista över miljövariabler som exponeras för programmet"
 
 #. TRANSLATORS: <full-month-name> <day-of-month>, <year-with-century>
 #: src/widgets/appInfoViewer.js:61
@@ -392,7 +388,7 @@ msgstr "Portalversion"
 
 #: src/widgets/globalInfoViewer.ui:81
 msgid "Changes Path"
-msgstr "Ändrar sökväg"
+msgstr "Sökväg till ändringsfilen"
 
 #: src/widgets/menu.ui:7
 msgid "_Help"
@@ -404,7 +400,7 @@ msgstr "_Dokumentation"
 
 #: src/widgets/menu.ui:15
 msgid "_Keyboard Shortcuts"
-msgstr "Tangentbords_genvägar"
+msgstr "_Tangentbordsgenvägar"
 
 #: src/widgets/menu.ui:19
 msgid "_About Flatseal"
@@ -432,7 +428,7 @@ msgstr "Alla systemkonfigurationer"
 
 #: src/widgets/pathRow.js:30
 msgid "all system libraries, executables and static data"
-msgstr "Alla systemets bibliotek, exekverbara och statisk data"
+msgstr "Alla systembibliotek, körbara filer och statiska data"
 
 #: src/widgets/pathRow.js:31
 msgid "all system files"
@@ -444,7 +440,7 @@ msgstr "Alla användarfiler"
 
 #: src/widgets/pathRow.js:33
 msgid "the desktop directory"
-msgstr "Skrivbord"
+msgstr "Skrivbordsmappen"
 
 #: src/widgets/pathRow.js:34
 msgid "the documents directory"
@@ -464,7 +460,7 @@ msgstr "Bildmappen"
 
 #: src/widgets/pathRow.js:38
 msgid "the public directory"
-msgstr "Publikt"
+msgstr "Den offentliga mappen"
 
 #: src/widgets/pathRow.js:39
 msgid "the videos directory"
@@ -472,7 +468,7 @@ msgstr "Videomappen"
 
 #: src/widgets/pathRow.js:40
 msgid "the templates directory"
-msgstr "Mallar"
+msgstr "Mallmappen"
 
 #: src/widgets/pathRow.js:41
 msgid "the config directory"
@@ -498,7 +494,7 @@ msgstr "Kan läsa: %s"
 #: src/widgets/pathRow.js:60
 #, javascript-format
 msgid "Can modify and read: %s"
-msgstr "Kan ändra och läsa: %s"
+msgstr "Kan läsa och ändra: %s"
 
 #: src/widgets/pathRow.js:61
 #, javascript-format
@@ -513,7 +509,7 @@ msgstr "Kan inte läsa: %s"
 #: src/widgets/pathRow.js:68
 #, javascript-format
 msgid "Can't modify or read: %s"
-msgstr "Kan inte ändra eller läsa: %s"
+msgstr "Kan varken läsa eller ändra: %s"
 
 #: src/widgets/pathRow.js:69 src/widgets/pathRow.js:70
 #, javascript-format
@@ -522,7 +518,7 @@ msgstr "Kan inte skapa, ändra eller läsa: %s"
 
 #: src/widgets/permissionPortalRow.ui:11
 msgid "Unset"
-msgstr "Avlägsna"
+msgstr "Återställ"
 
 #: src/widgets/relativePathRow.js:84
 msgid "Default paths can't be removed"
@@ -531,15 +527,15 @@ msgstr "Standardsökvägar kan inte tas bort"
 #: src/widgets/resetButton.js:37 src/widgets/resetButton.js:55
 #: src/widgets/resetButton.js:62 src/widgets/window.js:107
 msgid "_Reset"
-msgstr "_Återställ"
+msgstr "Åter_ställ"
 
 #: src/widgets/resetButton.js:65
 msgid "No changes made to this application"
-msgstr "Inga ändringar gjorda för det här programmet"
+msgstr "Inga ändringar har gjorts för programmet"
 
 #: src/widgets/resetButton.js:68
 msgid "Reset this application permissions"
-msgstr "Återställ det här programmets behörigheter"
+msgstr "Återställ behörigheterna för det här programmet"
 
 #: src/widgets/resetButton.js:70
 msgid ", including changes not made with Flatseal"
@@ -551,7 +547,7 @@ msgstr "Allmänt"
 
 #: src/widgets/shortcutsWindow.ui:11
 msgid "Show mnemonics"
-msgstr "Visa minnestekniker"
+msgstr "Visa åtkomsttangenter"
 
 #: src/widgets/shortcutsWindow.ui:17
 msgid "Show documentation"
@@ -571,7 +567,7 @@ msgstr "Avsluta"
 
 #: src/widgets/shortcutsWindow.ui:42
 msgid "Navigation"
-msgstr "Navigation"
+msgstr "Navigering"
 
 #: src/widgets/shortcutsWindow.ui:46
 msgid "Move left"
@@ -599,7 +595,7 @@ msgstr "Sök"
 
 #: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:95
 msgid "Permissions"
-msgstr "Rättigheter"
+msgstr "Behörigheter"
 
 #: src/widgets/shortcutsWindow.ui:86
 msgid "Toggle"
