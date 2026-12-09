@@ -1,14 +1,14 @@
 # Flatseal - Bulgarian Translation
-# Copyright (C) 2022-2025
+# Copyright (C) 2022-2026
 # This file is distributed under the same license as the flatseal package.
-# Georgi Georgiev (RacerBG) <g.georgiev.shumen@gmail.com>, 2022, 2023, 2024, 2025
+# Georgi Georgiev (RacerBG) <g.georgiev.shumen@gmail.com>, 2022, 2023, 2024, 2025, 2026
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-26 08:09-0300\n"
-"PO-Revision-Date: 2025-02-22 14:26+0200\n"
+"PO-Revision-Date: 2026-12-09 18:28+0200\n"
 "Last-Translator: Georgi Georgiev (RacerBG) <g.georgiev.shumen@gmail.com>\n"
 "Language-Team: \n"
 "Language: bg_BG\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Poedit 3.10\n"
 
 #. TRANSLATORS: Don't translate this text
 #: data/com.github.tchx84.Flatseal.desktop.in:3
@@ -38,8 +38,8 @@ msgid ""
 "Flatseal is a graphical utility to review and modify permissions from your "
 "Flatpak applications."
 msgstr ""
-"Flatseal е графична програма за преглед и промяна на разрешенията за вашите "
-"приложения от Flatpak."
+"Flatseal е графичен инструмент за преглед и промяна на разрешенията за "
+"вашите приложения от Flatpak."
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:21
 msgid "The Flatseal main window"
@@ -112,7 +112,7 @@ msgstr "Всички устройства (например уеб камера)
 
 #: src/models/devices.js:97
 msgid "List of devices available in the sandbox"
-msgstr "Устройства в ограничената среда"
+msgstr "Достъпни устройства в пясъчника"
 
 #: src/models/features.js:37
 msgid "Development syscalls (e.g. ptrace)"
@@ -128,7 +128,7 @@ msgstr "Bluetooth"
 
 #: src/models/features.js:58
 msgid "Controller Area Network bus"
-msgstr "Шина CAN"
+msgstr "CAN шина"
 
 #: src/models/features.js:65
 msgid "Application Shared Memory"
@@ -136,7 +136,7 @@ msgstr "Споделена памет"
 
 #: src/models/features.js:90
 msgid "List of features available to the application"
-msgstr "Функции за приложението"
+msgstr "Достъпни функции за приложението"
 
 #: src/models/filesystems.js:37
 msgid "All system files"
@@ -156,7 +156,7 @@ msgstr "Всички потребителски файлове"
 
 #: src/models/filesystems.js:83 src/models/filesystemsOther.js:64
 msgid "List of filesystem subsets available to the application"
-msgstr "Подгрупи на файловата система за приложението"
+msgstr "Достъпни подгрупи на файловата система за приложението"
 
 #: src/models/filesystemsOther.js:39
 msgid "Other files"
@@ -176,7 +176,7 @@ msgstr "например .thunderbird"
 
 #: src/models/persistent.js:62
 msgid "List of homedir-relative paths created in the sandbox"
-msgstr "Създадени в домашната папка местоположения в ограничената среда"
+msgstr "Създадени в домашната папка местоположения в пясъчника"
 
 #: src/models/portals.js:118
 msgid "Background"
@@ -281,7 +281,7 @@ msgstr "Системна шина D-Bus"
 
 #: src/models/sockets.js:79
 msgid "Secure Shell agent"
-msgstr "Агент SSH"
+msgstr "SSH агент"
 
 #: src/models/sockets.js:86
 msgid "Smart cards"
@@ -293,7 +293,7 @@ msgstr "Принтиране"
 
 #: src/models/sockets.js:100
 msgid "GPG-Agent directories"
-msgstr "Папките на агент GPG"
+msgstr "Папките на GPG агент"
 
 #: src/models/sockets.js:107
 msgid "Inherit Wayland socket"
@@ -301,26 +301,23 @@ msgstr "Наследява гнездото Wayland"
 
 #: src/models/sockets.js:132
 msgid "List of well-known sockets available in the sandbox"
-msgstr "Гнезда в ограничената среда"
+msgstr "Достъпни гнезда в пясъчника"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "USB устройства"
+msgstr "Разрешени устройства"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "например vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "USB устройства"
+msgstr "Неразрешени устройства"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "Устройства в ограничената среда"
+msgstr "Достъпни USB устройства през портала"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -353,7 +350,7 @@ msgstr "Последно обновяване"
 
 #: src/widgets/appInfoViewer.ui:85
 msgid "Runtime"
-msgstr "Платформа"
+msgstr "Среда за изпълнение"
 
 #: src/widgets/busNameRow.js:35 src/widgets/pathRow.js:73
 #: src/widgets/relativePathRow.js:33 src/widgets/usbRow.js:38
@@ -487,7 +484,7 @@ msgstr "папката с данни"
 
 #: src/widgets/pathRow.js:44
 msgid "the runtime directory"
-msgstr "папката на платформата"
+msgstr "папката на средата за изпълнение"
 
 #: src/widgets/pathRow.js:59
 #, javascript-format
@@ -626,7 +623,7 @@ msgstr "_Отмени"
 
 #: src/widgets/window.js:106
 msgid "Cannot load overrides due to incorrect contents"
-msgstr "Промените не могат да се заредят поради неправилно съдържание"
+msgstr "Заместванията не могат да се заредят поради неправилно съдържание"
 
 #: src/widgets/window.js:113
 msgid "Refreshed due to changes in Flatpak installations"
