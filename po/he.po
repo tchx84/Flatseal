@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-26 08:09-0300\n"
+"POT-Creation-Date: 2026-11-11 11:26-0300\n"
 "PO-Revision-Date: 2024-09-21 23:01+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <heb-bugzap@hamakor.org.il>\n"
@@ -526,7 +526,7 @@ msgid "Default paths can't be removed"
 msgstr "אי אפשר להסיר את נתיבי ברירת המחדל"
 
 #: src/widgets/resetButton.js:37 src/widgets/resetButton.js:55
-#: src/widgets/resetButton.js:62 src/widgets/window.js:107
+#: src/widgets/resetButton.js:62 src/widgets/window.js:110
 msgid "_Reset"
 msgstr "_איפוס"
 
@@ -594,7 +594,7 @@ msgstr "יישומים"
 msgid "Find"
 msgstr "איתור"
 
-#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:95
+#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:106
 msgid "Permissions"
 msgstr "הרשאות"
 
@@ -614,19 +614,19 @@ msgstr "איתור הבא"
 msgid "Find previous"
 msgstr "איתור הקודם"
 
-#: src/widgets/window.js:99
+#: src/widgets/window.js:102
 msgid "Permissions have been reset"
 msgstr "ההרשאות אופסו"
 
-#: src/widgets/window.js:100
+#: src/widgets/window.js:103
 msgid "_Undo"
 msgstr "_ביטול"
 
-#: src/widgets/window.js:106
+#: src/widgets/window.js:109
 msgid "Cannot load overrides due to incorrect contents"
 msgstr "לא ניתן לטעון שינויים עקב תוכן שגוי"
 
-#: src/widgets/window.js:113
+#: src/widgets/window.js:116
 msgid "Refreshed due to changes in Flatpak installations"
 msgstr "רענן עקב שינויים בהתקנות Flatpak"
 
@@ -634,6 +634,11 @@ msgstr "רענן עקב שינויים בהתקנות Flatpak"
 msgid "Main Menu"
 msgstr "תפריט ראשי"
 
-#: src/widgets/window.ui:75
+#: src/widgets/window.ui:65
+#, fuzzy
+msgid "Show only changed applications"
+msgstr "לא בוצעו שינויים ליישום הזה"
+
+#: src/widgets/window.ui:86
 msgid "No applications found."
 msgstr "לא נמצאו יישומים."

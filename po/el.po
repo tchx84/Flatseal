@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-26 08:09-0300\n"
+"POT-Creation-Date: 2026-11-11 11:26-0300\n"
 "PO-Revision-Date: 2024-04-03 13:31+0300\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -536,7 +536,7 @@ msgid "Default paths can't be removed"
 msgstr "Οι προεπιλεγμένες διαδρομές δεν μπορούν να αφαιρεθούν"
 
 #: src/widgets/resetButton.js:37 src/widgets/resetButton.js:55
-#: src/widgets/resetButton.js:62 src/widgets/window.js:107
+#: src/widgets/resetButton.js:62 src/widgets/window.js:110
 msgid "_Reset"
 msgstr "_Επαναφορά"
 
@@ -604,7 +604,7 @@ msgstr "Εφαρμογές"
 msgid "Find"
 msgstr "Εύρεση"
 
-#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:95
+#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:106
 msgid "Permissions"
 msgstr "Δικαιώματα"
 
@@ -624,19 +624,19 @@ msgstr "Εύρεση επόμενου"
 msgid "Find previous"
 msgstr "Εύρεση προηγούμενου"
 
-#: src/widgets/window.js:99
+#: src/widgets/window.js:102
 msgid "Permissions have been reset"
 msgstr "Τα δικαιώματα έχουν επαναφερθεί"
 
-#: src/widgets/window.js:100
+#: src/widgets/window.js:103
 msgid "_Undo"
 msgstr "_Αναίρεση"
 
-#: src/widgets/window.js:106
+#: src/widgets/window.js:109
 msgid "Cannot load overrides due to incorrect contents"
 msgstr "Δεν είναι δυνατή η φόρτωση προσπελάσεων λόγω λανθασμένου περιεχομένου"
 
-#: src/widgets/window.js:113
+#: src/widgets/window.js:116
 msgid "Refreshed due to changes in Flatpak installations"
 msgstr "Ανανεώθηκε λόγω αλλαγών στις εγκαταστάσεις Flatpak"
 
@@ -644,6 +644,11 @@ msgstr "Ανανεώθηκε λόγω αλλαγών στις εγκαταστά
 msgid "Main Menu"
 msgstr "Κεντρικό μενού"
 
-#: src/widgets/window.ui:75
+#: src/widgets/window.ui:65
+#, fuzzy
+msgid "Show only changed applications"
+msgstr "Καμία αλλαγή σε αυτή την εφαρμογή"
+
+#: src/widgets/window.ui:86
 msgid "No applications found."
 msgstr "Δεν βρέθηκαν εφαρμογές."

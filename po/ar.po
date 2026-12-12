@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-26 08:09-0300\n"
+"POT-Creation-Date: 2026-11-11 11:26-0300\n"
 "PO-Revision-Date: 2024-10-17 03:20+0300\n"
 "Last-Translator: Ahmed Mohammed <iramosu@protonmail.com>\n"
 "Language-Team: \n"
@@ -528,7 +528,7 @@ msgid "Default paths can't be removed"
 msgstr "لا يمكن إزالة المسارات المبدئية"
 
 #: src/widgets/resetButton.js:37 src/widgets/resetButton.js:55
-#: src/widgets/resetButton.js:62 src/widgets/window.js:107
+#: src/widgets/resetButton.js:62 src/widgets/window.js:110
 msgid "_Reset"
 msgstr "_صَفِّر"
 
@@ -596,7 +596,7 @@ msgstr "التطبيقات"
 msgid "Find"
 msgstr "اعثر"
 
-#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:95
+#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:106
 msgid "Permissions"
 msgstr "الأذونات"
 
@@ -616,19 +616,19 @@ msgstr "اعثر على التالي"
 msgid "Find previous"
 msgstr "اعثر على السّابق"
 
-#: src/widgets/window.js:99
+#: src/widgets/window.js:102
 msgid "Permissions have been reset"
 msgstr "صُفِّرَت الأذونات"
 
-#: src/widgets/window.js:100
+#: src/widgets/window.js:103
 msgid "_Undo"
 msgstr "ت_راجع"
 
-#: src/widgets/window.js:106
+#: src/widgets/window.js:109
 msgid "Cannot load overrides due to incorrect contents"
 msgstr "تعذر تحميل التجاوزات بسبب المحتوى الخاطئ"
 
-#: src/widgets/window.js:113
+#: src/widgets/window.js:116
 msgid "Refreshed due to changes in Flatpak installations"
 msgstr "أُعيد التحميل لتغييرات في تنزيلات فلاتباك"
 
@@ -636,6 +636,11 @@ msgstr "أُعيد التحميل لتغييرات في تنزيلات فلات�
 msgid "Main Menu"
 msgstr "القائمة الرئيسة"
 
-#: src/widgets/window.ui:75
+#: src/widgets/window.ui:65
+#, fuzzy
+msgid "Show only changed applications"
+msgstr "لا تغييرات على هذا التطبيق"
+
+#: src/widgets/window.ui:86
 msgid "No applications found."
 msgstr "لم يُعثَر على تطبيقات."

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-26 08:09-0300\n"
+"POT-Creation-Date: 2026-11-11 11:26-0300\n"
 "PO-Revision-Date: 2026-11-20 12:00+0200\n"
 "Last-Translator: Andrii Butsvin "
 "<58703326+andreysey@users.noreply.github.com>\n"
@@ -532,7 +532,7 @@ msgid "Default paths can't be removed"
 msgstr "Типові шляхи не можна вилучити"
 
 #: src/widgets/resetButton.js:37 src/widgets/resetButton.js:55
-#: src/widgets/resetButton.js:62 src/widgets/window.js:107
+#: src/widgets/resetButton.js:62 src/widgets/window.js:110
 msgid "_Reset"
 msgstr "_Скинути"
 
@@ -600,7 +600,7 @@ msgstr "Програми"
 msgid "Find"
 msgstr "Знайти"
 
-#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:95
+#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:106
 msgid "Permissions"
 msgstr "Дозволи"
 
@@ -620,19 +620,19 @@ msgstr "Знайти наступне"
 msgid "Find previous"
 msgstr "Знайти попереднє"
 
-#: src/widgets/window.js:99
+#: src/widgets/window.js:102
 msgid "Permissions have been reset"
 msgstr "Дозволи скинуто"
 
-#: src/widgets/window.js:100
+#: src/widgets/window.js:103
 msgid "_Undo"
 msgstr "_Скасувати"
 
-#: src/widgets/window.js:106
+#: src/widgets/window.js:109
 msgid "Cannot load overrides due to incorrect contents"
 msgstr "Не вдалося завантажити перевизначення через неправильний вміст"
 
-#: src/widgets/window.js:113
+#: src/widgets/window.js:116
 msgid "Refreshed due to changes in Flatpak installations"
 msgstr "Оновлено через зміни у встановленнях Flatpak"
 
@@ -640,10 +640,10 @@ msgstr "Оновлено через зміни у встановленнях Fla
 msgid "Main Menu"
 msgstr "Головне меню"
 
-#: src/widgets/window.ui:75
-msgid "No applications found."
-msgstr "Не знайдено жодної програми."
-
 #: src/widgets/window.ui:65
 msgid "Show only changed applications"
 msgstr "Показувати лише змінені програми"
+
+#: src/widgets/window.ui:86
+msgid "No applications found."
+msgstr "Не знайдено жодної програми."
