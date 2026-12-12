@@ -303,23 +303,20 @@ msgid "List of well-known sockets available in the sandbox"
 msgstr "Lista de zócalos conocidos disponibles en el sandbox"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "Dispositivos USB"
+msgstr "Dispositivos permitidos"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
 msgstr ""
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "Dispositivos USB"
+msgstr "Dispositivos bloqueados"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "Lista de dispositivos disponibles en el sandbox"
+msgstr "Lista de dispositivos USB accesibles a través del portal"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -636,9 +633,8 @@ msgid "Main Menu"
 msgstr "Menú Principal"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "No se hicieron cambios a esta aplicación"
+msgstr "Mostrar solo las aplicaciones modificadas"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."
