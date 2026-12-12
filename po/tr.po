@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-26 08:09-0300\n"
+"POT-Creation-Date: 2026-11-11 11:26-0300\n"
 "PO-Revision-Date: 2024-01-19 00:24+0300\n"
 "Last-Translator: Sabri Ünal <libreajans@gmail.com>\n"
 "Language-Team: Türkçe <takim@gnome.org.tr>\n"
@@ -531,7 +531,7 @@ msgid "Default paths can't be removed"
 msgstr "Varsayılan yollar kaldırılamaz"
 
 #: src/widgets/resetButton.js:37 src/widgets/resetButton.js:55
-#: src/widgets/resetButton.js:62 src/widgets/window.js:107
+#: src/widgets/resetButton.js:62 src/widgets/window.js:110
 msgid "_Reset"
 msgstr "_Sıfırla"
 
@@ -599,7 +599,7 @@ msgstr "Uygulamalar"
 msgid "Find"
 msgstr "Bul"
 
-#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:95
+#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:106
 msgid "Permissions"
 msgstr "İzinler"
 
@@ -619,19 +619,19 @@ msgstr "Sonraki sonucu bul"
 msgid "Find previous"
 msgstr "Önceki sonucu bul"
 
-#: src/widgets/window.js:99
+#: src/widgets/window.js:102
 msgid "Permissions have been reset"
 msgstr "İzinler sıfırlandı"
 
-#: src/widgets/window.js:100
+#: src/widgets/window.js:103
 msgid "_Undo"
 msgstr "_Geri al"
 
-#: src/widgets/window.js:106
+#: src/widgets/window.js:109
 msgid "Cannot load overrides due to incorrect contents"
 msgstr "Yanlış içerik nedeniyle değişiklikler yüklenemiyor"
 
-#: src/widgets/window.js:113
+#: src/widgets/window.js:116
 msgid "Refreshed due to changes in Flatpak installations"
 msgstr "Flatpak kurulumlarındaki değişiklikler nedeniyle yenilendi"
 
@@ -639,6 +639,11 @@ msgstr "Flatpak kurulumlarındaki değişiklikler nedeniyle yenilendi"
 msgid "Main Menu"
 msgstr "Ana Menü"
 
-#: src/widgets/window.ui:75
+#: src/widgets/window.ui:65
+#, fuzzy
+msgid "Show only changed applications"
+msgstr "Bu uygulamada herhangi bir değişiklik yapılmadı"
+
+#: src/widgets/window.ui:86
 msgid "No applications found."
 msgstr "Hiçbir uygulama bulunamadı."

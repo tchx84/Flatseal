@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-26 08:09-0300\n"
+"POT-Creation-Date: 2026-11-11 11:26-0300\n"
 "PO-Revision-Date: 2023-09-23 16:22+0700\n"
 "Last-Translator: Kukuh Syafaat <kukuhsyafaat@gnome.org>\n"
 "Language-Team: \n"
@@ -529,7 +529,7 @@ msgid "Default paths can't be removed"
 msgstr "Path bawaan tidak dapat dihapus"
 
 #: src/widgets/resetButton.js:37 src/widgets/resetButton.js:55
-#: src/widgets/resetButton.js:62 src/widgets/window.js:107
+#: src/widgets/resetButton.js:62 src/widgets/window.js:110
 msgid "_Reset"
 msgstr "Atu_r Ulang"
 
@@ -597,7 +597,7 @@ msgstr "Aplikasi"
 msgid "Find"
 msgstr "Cari"
 
-#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:95
+#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:106
 msgid "Permissions"
 msgstr "Izin"
 
@@ -617,19 +617,19 @@ msgstr "Cari berikutnya"
 msgid "Find previous"
 msgstr "Cari sebelumnya"
 
-#: src/widgets/window.js:99
+#: src/widgets/window.js:102
 msgid "Permissions have been reset"
 msgstr "Izin telah diatur ulang"
 
-#: src/widgets/window.js:100
+#: src/widgets/window.js:103
 msgid "_Undo"
 msgstr "_Tak jadi"
 
-#: src/widgets/window.js:106
+#: src/widgets/window.js:109
 msgid "Cannot load overrides due to incorrect contents"
 msgstr "Tidak dapat memuat penggantian karena konten salah"
 
-#: src/widgets/window.js:113
+#: src/widgets/window.js:116
 msgid "Refreshed due to changes in Flatpak installations"
 msgstr "Disegarkan karena perubahan dalam pemasangan Flatpak"
 
@@ -637,6 +637,11 @@ msgstr "Disegarkan karena perubahan dalam pemasangan Flatpak"
 msgid "Main Menu"
 msgstr "Menu Utama"
 
-#: src/widgets/window.ui:75
+#: src/widgets/window.ui:65
+#, fuzzy
+msgid "Show only changed applications"
+msgstr "Tidak ada perubahan pada aplikasi ini"
+
+#: src/widgets/window.ui:86
 msgid "No applications found."
 msgstr "Tidak ada aplikasi yang ditemukan."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-26 08:09-0300\n"
+"POT-Creation-Date: 2026-11-11 11:26-0300\n"
 "PO-Revision-Date: 2026-10-25 10:04+0800\n"
 "Last-Translator: Alang Hsu <alang.hsu@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <zh_TW@li.org>\n"
@@ -522,7 +522,7 @@ msgid "Default paths can't be removed"
 msgstr "無法移除預設路徑"
 
 #: src/widgets/resetButton.js:37 src/widgets/resetButton.js:55
-#: src/widgets/resetButton.js:62 src/widgets/window.js:107
+#: src/widgets/resetButton.js:62 src/widgets/window.js:110
 msgid "_Reset"
 msgstr "重設(_R)"
 
@@ -590,7 +590,7 @@ msgstr "應用程式"
 msgid "Find"
 msgstr "尋找"
 
-#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:95
+#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:106
 msgid "Permissions"
 msgstr "權限"
 
@@ -610,19 +610,19 @@ msgstr "尋找下一個"
 msgid "Find previous"
 msgstr "尋找上一個"
 
-#: src/widgets/window.js:99
+#: src/widgets/window.js:102
 msgid "Permissions have been reset"
 msgstr "權限已重設"
 
-#: src/widgets/window.js:100
+#: src/widgets/window.js:103
 msgid "_Undo"
 msgstr "復原(_U)"
 
-#: src/widgets/window.js:106
+#: src/widgets/window.js:109
 msgid "Cannot load overrides due to incorrect contents"
 msgstr "因內容錯誤，無法載入覆寫"
 
-#: src/widgets/window.js:113
+#: src/widgets/window.js:116
 msgid "Refreshed due to changes in Flatpak installations"
 msgstr "因 Flatpak 安裝變更已重新整理"
 
@@ -630,6 +630,11 @@ msgstr "因 Flatpak 安裝變更已重新整理"
 msgid "Main Menu"
 msgstr "主選單"
 
-#: src/widgets/window.ui:75
+#: src/widgets/window.ui:65
+#, fuzzy
+msgid "Show only changed applications"
+msgstr "未對此應用程式進行任何變更"
+
+#: src/widgets/window.ui:86
 msgid "No applications found."
 msgstr "找不到應用程式。"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-26 08:09-0300\n"
+"POT-Creation-Date: 2026-11-11 11:26-0300\n"
 "PO-Revision-Date: 2024-05-06 19:26+0530\n"
 "Last-Translator: Scrambled777 <weblate.scrambled777@simplelogin.com>\n"
 "Language-Team: Hindi\n"
@@ -529,7 +529,7 @@ msgid "Default paths can't be removed"
 msgstr "तयशुदा पथ नहीं हटाए जा सकते"
 
 #: src/widgets/resetButton.js:37 src/widgets/resetButton.js:55
-#: src/widgets/resetButton.js:62 src/widgets/window.js:107
+#: src/widgets/resetButton.js:62 src/widgets/window.js:110
 msgid "_Reset"
 msgstr "रीसेट (_R)"
 
@@ -597,7 +597,7 @@ msgstr "अनुप्रयोग"
 msgid "Find"
 msgstr "खोजें"
 
-#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:95
+#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:106
 msgid "Permissions"
 msgstr "अनुमतियां"
 
@@ -617,19 +617,19 @@ msgstr "अगला खोजें"
 msgid "Find previous"
 msgstr "पिछला खोजें"
 
-#: src/widgets/window.js:99
+#: src/widgets/window.js:102
 msgid "Permissions have been reset"
 msgstr "अनुमतियां रीसेट कर दी गई हैं"
 
-#: src/widgets/window.js:100
+#: src/widgets/window.js:103
 msgid "_Undo"
 msgstr "पूर्ववत करें (_U)"
 
-#: src/widgets/window.js:106
+#: src/widgets/window.js:109
 msgid "Cannot load overrides due to incorrect contents"
 msgstr "गलत सामग्री के कारण अध्यारोहण लोड नहीं किया जा सकता"
 
-#: src/widgets/window.js:113
+#: src/widgets/window.js:116
 msgid "Refreshed due to changes in Flatpak installations"
 msgstr "Flatpak संस्थापनों में परिवर्तन के कारण ताजा किया गया"
 
@@ -637,6 +637,11 @@ msgstr "Flatpak संस्थापनों में परिवर्त�
 msgid "Main Menu"
 msgstr "मुख्य मेनू"
 
-#: src/widgets/window.ui:75
+#: src/widgets/window.ui:65
+#, fuzzy
+msgid "Show only changed applications"
+msgstr "इस अनुप्रयोग में कोई बदलाव नहीं किया गया है"
+
+#: src/widgets/window.ui:86
 msgid "No applications found."
 msgstr "कोई अनुप्रयोग नहीं मिला।"

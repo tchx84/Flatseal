@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-26 08:09-0300\n"
+"POT-Creation-Date: 2026-11-11 11:26-0300\n"
 "PO-Revision-Date: 2026-05-15 17:54+0200\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
 "Language-Team: \n"
@@ -530,7 +530,7 @@ msgid "Default paths can't be removed"
 msgstr "Standaardlocaties kunnen niet worden verwijderd"
 
 #: src/widgets/resetButton.js:37 src/widgets/resetButton.js:55
-#: src/widgets/resetButton.js:62 src/widgets/window.js:107
+#: src/widgets/resetButton.js:62 src/widgets/window.js:110
 msgid "_Reset"
 msgstr "Standaa_rdwaarden"
 
@@ -598,7 +598,7 @@ msgstr "Toepassingen"
 msgid "Find"
 msgstr "Zoeken"
 
-#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:95
+#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:106
 msgid "Permissions"
 msgstr "Bevoegdheden"
 
@@ -618,19 +618,19 @@ msgstr "Volgende zoeken"
 msgid "Find previous"
 msgstr "Vorige zoeken"
 
-#: src/widgets/window.js:99
+#: src/widgets/window.js:102
 msgid "Permissions have been reset"
 msgstr "De bevoegdheden zijn hersteld"
 
-#: src/widgets/window.js:100
+#: src/widgets/window.js:103
 msgid "_Undo"
 msgstr "_Ongedaan maken"
 
-#: src/widgets/window.js:106
+#: src/widgets/window.js:109
 msgid "Cannot load overrides due to incorrect contents"
 msgstr "De voorrangsregels kunnen niet worden geladen wegens onjuiste inhoud"
 
-#: src/widgets/window.js:113
+#: src/widgets/window.js:116
 msgid "Refreshed due to changes in Flatpak installations"
 msgstr "Vernieuwd wegens wijzigingen in Flatpakinstallaties"
 
@@ -638,6 +638,11 @@ msgstr "Vernieuwd wegens wijzigingen in Flatpakinstallaties"
 msgid "Main Menu"
 msgstr "Hoofdmenu"
 
-#: src/widgets/window.ui:75
+#: src/widgets/window.ui:65
+#, fuzzy
+msgid "Show only changed applications"
+msgstr "Geen wijzigingen aangebracht aan deze toepassing"
+
+#: src/widgets/window.ui:86
 msgid "No applications found."
 msgstr "Er zijn geen toepassingen aangetroffen."
