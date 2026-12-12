@@ -1,5 +1,7 @@
 /* exported setup update has hasOnly hasInTotal startService
-   stopService getValueFromService waitForService partialService */
+   stopService getValueFromService waitForService partialService
+   getPermissionsFromService setPermissionsInService
+   getServiceCalls resetServiceCalls */
 /* eslint no-extend-native: */
 
 /* utils.js
@@ -31,6 +33,11 @@ const TestPermissionStoreIface = `
 <node xmlns:doc="http://www.freedesktop.org/dbus/1.0/doc.dtd">
     <interface name="org.freedesktop.impl.portal.PermissionStore">
         <method name="testPartialTable">
+        </method>
+        <method name="testGetCalls">
+            <arg type="a(ssssas)" name="calls" direction="out"/>
+        </method>
+        <method name="testResetCalls">
         </method>
     </interface>
 </node>
@@ -137,28 +144,51 @@ function stopService() {
 }
 
 
-function getValueFromService(table, id, allowed, appId) {
-    const {PermissionsIface} = imports.models.portals;
-    const Proxy = Gio.DBusProxy.makeProxyWrapper(PermissionsIface);
-
-    const proxy = new Proxy(
+function _getServiceProxy(iface) {
+    const Proxy = Gio.DBusProxy.makeProxyWrapper(iface);
+    return new Proxy(
         Gio.DBus.session,
         GLib.getenv('FLATSEAL_PORTAL_BUS_NAME'),
         '/org/freedesktop/impl/portal/PermissionStore');
+}
 
-    let appIds;
+
+function getPermissionsFromService(table, id, appId) {
+    const {PermissionsIface} = imports.models.portals;
+    const proxy = _getServiceProxy(PermissionsIface);
+
     try {
-        [appIds] = proxy.LookupSync(table, id);
+        const [appIds] = proxy.LookupSync(table, id);
+        return appId in appIds ? appIds[appId] : null;
     } catch (err) {
-        appIds = null;
+        return null;
     }
+}
 
-    // check if no entry in the permission store
-    if (allowed === null && (appIds === null || !(appId in appIds)))
-        return true;
 
-    const value = appId in appIds && appIds[appId][0] === allowed;
-    return value;
+function getValueFromService(table, id, expected, appId) {
+    const permissions = getPermissionsFromService(table, id, appId);
+    if (permissions === null || expected === null)
+        return permissions === expected;
+
+    return permissions.length === expected.length && permissions.every((value, index) => value === expected[index]);
+}
+
+
+function setPermissionsInService(table, id, appId, permissions) {
+    const {PermissionsIface} = imports.models.portals;
+    _getServiceProxy(PermissionsIface).SetPermissionSync(table, false, id, appId, permissions);
+}
+
+
+function getServiceCalls() {
+    const [calls] = _getServiceProxy(TestPermissionStoreIface).testGetCallsSync();
+    return calls;
+}
+
+
+function resetServiceCalls() {
+    _getServiceProxy(TestPermissionStoreIface).testResetCallsSync();
 }
 
 function waitForService() {

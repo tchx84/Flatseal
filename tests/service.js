@@ -49,6 +49,11 @@ const PermissionsIface = `
         </method>
         <method name="testPartialTable">
         </method>
+        <method name="testGetCalls">
+            <arg type="a(ssssas)" name="calls" direction="out"/>
+        </method>
+        <method name="testResetCalls">
+        </method>
         <property name="version" type="u" access="read"/>
     </interface>
 </node>
@@ -57,6 +62,7 @@ const PermissionsIface = `
 
 class MockPermissionsStore {
     constructor() {
+        this._calls = [];
         this._store = {
             background: {
                 background: {},
@@ -104,8 +110,10 @@ class MockPermissionsStore {
         if (method === 'Lookup') {
             const [table, id] = params.deep_unpack();
 
-            if (!(table in this._store) || !(id in this._store[table]))
+            if (!(table in this._store) || !(id in this._store[table])) {
                 invocation.return_dbus_error('org.freedesktop.portal.Error.NotFound', '');
+                return;
+            }
 
             const data = new GLib.Variant('b', true);
             const permissions = new GLib.Variant('(a{sas}v)', [this._store[table][id], data]);
@@ -115,6 +123,7 @@ class MockPermissionsStore {
             const [table, create, id, appId, permissions] = params.deep_unpack();
 
             this._store[table][id][appId] = permissions;
+            this._calls.push([method, table, id, appId, permissions]);
 
             invocation.return_value(null);
         } else if (method === 'List') {
@@ -132,9 +141,17 @@ class MockPermissionsStore {
             if (table in this._store && id in this._store[table] && appId in this._store[table][id])
                 delete this._store[table][id][appId];
 
+            this._calls.push([method, table, id, appId, []]);
+
             invocation.return_value(null);
         } else if (method === 'testPartialTable') {
             delete this._store['devices']['microphone'];
+
+            invocation.return_value(null);
+        } else if (method === 'testGetCalls') {
+            invocation.return_value(new GLib.Variant('(a(ssssas))', [this._calls]));
+        } else if (method === 'testResetCalls') {
+            this._calls = [];
 
             invocation.return_value(null);
         }
