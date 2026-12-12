@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-26 08:09-0300\n"
+"POT-Creation-Date: 2026-11-11 11:26-0300\n"
 "PO-Revision-Date: 2023-09-14 10:56+0200\n"
 "Last-Translator: Milo Casagrande <milo@milo.name>\n"
 "Language-Team: Italian <tp@lists.linux.it>\n"
@@ -530,7 +530,7 @@ msgid "Default paths can't be removed"
 msgstr "I percorsi predefiniti non possono essere rimossi"
 
 #: src/widgets/resetButton.js:37 src/widgets/resetButton.js:55
-#: src/widgets/resetButton.js:62 src/widgets/window.js:107
+#: src/widgets/resetButton.js:62 src/widgets/window.js:110
 msgid "_Reset"
 msgstr "_Ripristina"
 
@@ -598,7 +598,7 @@ msgstr "Applicazioni"
 msgid "Find"
 msgstr "Trova"
 
-#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:95
+#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:106
 msgid "Permissions"
 msgstr "Permessi"
 
@@ -618,19 +618,19 @@ msgstr "Trova successivo"
 msgid "Find previous"
 msgstr "Trova precedente"
 
-#: src/widgets/window.js:99
+#: src/widgets/window.js:102
 msgid "Permissions have been reset"
 msgstr "I permessi sono stati reimpostati"
 
-#: src/widgets/window.js:100
+#: src/widgets/window.js:103
 msgid "_Undo"
 msgstr "A_nnulla"
 
-#: src/widgets/window.js:106
+#: src/widgets/window.js:109
 msgid "Cannot load overrides due to incorrect contents"
 msgstr "Impossibile caricare le sostituzioni a causa di contenuti errati"
 
-#: src/widgets/window.js:113
+#: src/widgets/window.js:116
 msgid "Refreshed due to changes in Flatpak installations"
 msgstr "Aggiornato a causa di modifiche nelle installazioni Flatpak"
 
@@ -638,6 +638,11 @@ msgstr "Aggiornato a causa di modifiche nelle installazioni Flatpak"
 msgid "Main Menu"
 msgstr "Menù principale"
 
-#: src/widgets/window.ui:75
+#: src/widgets/window.ui:65
+#, fuzzy
+msgid "Show only changed applications"
+msgstr "Nessuna modifica apportata a questa applicazione"
+
+#: src/widgets/window.ui:86
 msgid "No applications found."
 msgstr "Non è stata trovata alcuna applicazione."

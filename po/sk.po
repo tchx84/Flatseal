@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Flatseal v2.4.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-26 08:09-0300\n"
+"POT-Creation-Date: 2026-11-11 11:26-0300\n"
 "PO-Revision-Date: 2026-10-14 11:46+0200\n"
 "Last-Translator: Jozef Gaal <preklady@mayday.sk>\n"
 "Language-Team: Jozef Gaal <preklady@mayday.sk>\n"
@@ -525,7 +525,7 @@ msgid "Default paths can't be removed"
 msgstr "Predvolené cesty nie je možné odstrániť"
 
 #: src/widgets/resetButton.js:37 src/widgets/resetButton.js:55
-#: src/widgets/resetButton.js:62 src/widgets/window.js:107
+#: src/widgets/resetButton.js:62 src/widgets/window.js:110
 msgid "_Reset"
 msgstr "_Obnoviť"
 
@@ -593,7 +593,7 @@ msgstr "Aplikácie"
 msgid "Find"
 msgstr "Hľadať"
 
-#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:95
+#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:106
 msgid "Permissions"
 msgstr "Oprávnenia"
 
@@ -613,19 +613,19 @@ msgstr "Hľadať ďalšie"
 msgid "Find previous"
 msgstr "Hľadať predchádzajúce"
 
-#: src/widgets/window.js:99
+#: src/widgets/window.js:102
 msgid "Permissions have been reset"
 msgstr "Oprávnenia boli obnovené"
 
-#: src/widgets/window.js:100
+#: src/widgets/window.js:103
 msgid "_Undo"
 msgstr "_Späť"
 
-#: src/widgets/window.js:106
+#: src/widgets/window.js:109
 msgid "Cannot load overrides due to incorrect contents"
 msgstr "Nie je možné načítať prepísania kvôli nesprávnemu obsahu"
 
-#: src/widgets/window.js:113
+#: src/widgets/window.js:116
 msgid "Refreshed due to changes in Flatpak installations"
 msgstr "Obnovené kvôli zmenám v inštaláciách Flatpak"
 
@@ -633,6 +633,11 @@ msgstr "Obnovené kvôli zmenám v inštaláciách Flatpak"
 msgid "Main Menu"
 msgstr "Hlavná ponuka"
 
-#: src/widgets/window.ui:75
+#: src/widgets/window.ui:65
+#, fuzzy
+msgid "Show only changed applications"
+msgstr "V tejto aplikácii neboli vykonané žiadne zmeny"
+
+#: src/widgets/window.ui:86
 msgid "No applications found."
 msgstr "Nenašli sa žiadne aplikácie."

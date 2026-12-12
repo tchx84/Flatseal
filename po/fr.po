@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-26 08:09-0300\n"
+"POT-Creation-Date: 2026-11-11 11:26-0300\n"
 "PO-Revision-Date: 2025-08-05 11:09+0200\n"
 "Last-Translator: Léane GRASSER <leane.grasser@proton.me>\n"
 "Language-Team: French <gnomefr@traduc.org>\n"
@@ -533,7 +533,7 @@ msgid "Default paths can't be removed"
 msgstr "Les chemins par défaut ne peuvent pas être supprimés"
 
 #: src/widgets/resetButton.js:37 src/widgets/resetButton.js:55
-#: src/widgets/resetButton.js:62 src/widgets/window.js:107
+#: src/widgets/resetButton.js:62 src/widgets/window.js:110
 msgid "_Reset"
 msgstr "_Réinitialiser"
 
@@ -601,7 +601,7 @@ msgstr "Applications"
 msgid "Find"
 msgstr "Rechercher"
 
-#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:95
+#: src/widgets/shortcutsWindow.ui:82 src/widgets/window.ui:106
 msgid "Permissions"
 msgstr "Autorisations"
 
@@ -621,20 +621,20 @@ msgstr "Résultat suivant"
 msgid "Find previous"
 msgstr "Résultat précédent"
 
-#: src/widgets/window.js:99
+#: src/widgets/window.js:102
 msgid "Permissions have been reset"
 msgstr "Les autorisations ont été réinitialisées"
 
-#: src/widgets/window.js:100
+#: src/widgets/window.js:103
 msgid "_Undo"
 msgstr "_Annuler"
 
-#: src/widgets/window.js:106
+#: src/widgets/window.js:109
 msgid "Cannot load overrides due to incorrect contents"
 msgstr ""
 "Impossible de charger les modifications en raison d'un contenu incorrect"
 
-#: src/widgets/window.js:113
+#: src/widgets/window.js:116
 msgid "Refreshed due to changes in Flatpak installations"
 msgstr "Actualisé en raison de modifications dans les installations Flatpak"
 
@@ -642,6 +642,11 @@ msgstr "Actualisé en raison de modifications dans les installations Flatpak"
 msgid "Main Menu"
 msgstr "Menu principal"
 
-#: src/widgets/window.ui:75
+#: src/widgets/window.ui:65
+#, fuzzy
+msgid "Show only changed applications"
+msgstr "Aucune modification effectuée à cette application"
+
+#: src/widgets/window.ui:86
 msgid "No applications found."
 msgstr "Aucune application trouvée."
