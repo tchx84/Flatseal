@@ -3,6 +3,7 @@
 ## Table of contents
 
 - [Permissions](#permissions)
+	- [Allow, deny and precedence](#allow-deny-and-precedence)
 	- [Share](#share)
 	- [Socket](#socket)
 	- [Device](#device)
@@ -33,6 +34,32 @@ Both Flatseal and `flatpak override` command-line tool, use the overrides backen
 Dynamic refers to the permissions granted by the users when applications run. Dynamic permissions rely on resource providers called [Portals](https://github.com/flatpak/flatpak/wiki/Portals) and can require user confirmation, e.g. users can grant access to _one_ specific file thanks to the `org.freedesktop.portal.FileChooser` portal. The benefit of this model is that users don't need to trust applications with more resources than is strictly needed.
 
 Both Flatseal and `flatpak permissions` command-line tool, use the `org.freedesktop.impl.portal.PermissionStore` service to manage dynamic permissions.
+
+### Allow, deny and precedence
+
+Toggle permissions have three states, saved in the overrides of the selected application, or in the global overrides for "All Applications":
+
+State | Override | `flatpak override` equivalent
+--- | --- | ---
+Default (nothing selected) | nothing | n/a
+Allowed ✓ | `filesystems=home` | `--filesystem=home`
+Denied ⊖ | `filesystems=!home` | `--nofilesystem=home`
+
+The reset button brings a permission back to default. On default, a grey icon shows the inherited value, from the application or from global overrides.
+
+#### Precedence
+
+Order: _Application manifest_ < _Global overrides_ < _Application overrides_ ([flatpak-override](https://docs.flatpak.org/en/latest/flatpak-command-reference.html#flatpak-override))
+
+Example with __"All user files" denied__ in "All Applications" (globally):
+
+Application | Requests home | home in its overrides | Result
+--- | --- | --- | ---
+A | yes | default | Denied globally ⊖
+B | yes | Allowed ✓ | Allowed ✓
+C | no | default | Denied ⊖
+
+**Important**: Flatpak also has system overrides, written with `sudo flatpak override`, which Flatseal doesn't read yet. They apply only to system-wide installed applications, before user overrides: _Application manifest_ < _System global_ < _System application_ < _User global_ < _User application_. Choices made in Flatseal are user overrides, so they always apply, but the inherited value shown on default may be wrong. Use `flatpak info --show-permissions <application>` to check the effective permissions.
 
 ### Share
 

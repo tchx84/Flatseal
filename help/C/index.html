@@ -34,6 +34,9 @@
 <a href="#permissions">Permissions</a>
 <ul>
 <li>
+<a href="#allow-deny-and-precedence">Allow, deny and precedence</a>
+</li>
+<li>
 <a href="#share">Share</a>
 </li>
 <li>
@@ -93,6 +96,69 @@
 <p>Both Flatseal and <code>flatpak override</code> command-line tool, use the overrides backend to manage static permissions.</p>
 <p>Dynamic refers to the permissions granted by the users when applications run. Dynamic permissions rely on resource providers called <a href="https://github.com/flatpak/flatpak/wiki/Portals">Portals</a> and can require user confirmation, e.g. users can grant access to <em>one</em> specific file thanks to the <code>org.freedesktop.portal.FileChooser</code> portal. The benefit of this model is that users don’t need to trust applications with more resources than is strictly needed.</p>
 <p>Both Flatseal and <code>flatpak permissions</code> command-line tool, use the <code>org.freedesktop.impl.portal.PermissionStore</code> service to manage dynamic permissions.</p>
+<h3 id="allow-deny-and-precedence">Allow, deny and precedence</h3>
+<p>Toggle permissions have three states, saved in the overrides of the selected application, or in the global overrides for “All Applications”:</p>
+<table>
+<thead>
+<tr class="header">
+<th>State</th>
+<th>Override</th>
+<th><code>flatpak override</code> equivalent</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Default (nothing selected)</td>
+<td>nothing</td>
+<td>n/a</td>
+</tr>
+<tr class="even">
+<td>Allowed ✓</td>
+<td><code>filesystems=home</code></td>
+<td><code>--filesystem=home</code></td>
+</tr>
+<tr class="odd">
+<td>Denied ⊖</td>
+<td><code>filesystems=!home</code></td>
+<td><code>--nofilesystem=home</code></td>
+</tr>
+</tbody>
+</table>
+<p>The reset button brings a permission back to default. On default, a grey icon shows the inherited value, from the application or from global overrides.</p>
+<h4 id="precedence">Precedence</h4>
+<p>Order: <em>Application manifest</em> &lt; <em>Global overrides</em> &lt; <em>Application overrides</em> (<a href="https://docs.flatpak.org/en/latest/flatpak-command-reference.html#flatpak-override">flatpak-override</a>)</p>
+<p>Example with <strong>“All user files” denied</strong> in “All Applications” (globally):</p>
+<table>
+<thead>
+<tr class="header">
+<th>Application</th>
+<th>Requests home</th>
+<th>home in its overrides</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>yes</td>
+<td>default</td>
+<td>Denied globally ⊖</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>yes</td>
+<td>Allowed ✓</td>
+<td>Allowed ✓</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>no</td>
+<td>default</td>
+<td>Denied ⊖</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Important</strong>: Flatpak also has system overrides, written with <code>sudo flatpak override</code>, which Flatseal doesn’t read yet. They apply only to system-wide installed applications, before user overrides: <em>Application manifest</em> &lt; <em>System global</em> &lt; <em>System application</em> &lt; <em>User global</em> &lt; <em>User application</em>. Choices made in Flatseal are user overrides, so they always apply, but the inherited value shown on default may be wrong. Use <code>flatpak info --show-permissions &lt;application&gt;</code> to check the effective permissions.</p>
 <h3 id="share">Share</h3>
 <table>
 <colgroup>
