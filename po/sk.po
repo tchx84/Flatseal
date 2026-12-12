@@ -3,7 +3,6 @@
 # This file is distributed under the same license as the flatseal package.
 # Jozef Gaal <preklady@mayday.sk>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Flatseal v2.4.1\n"
