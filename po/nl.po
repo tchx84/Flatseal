@@ -1,22 +1,21 @@
-# SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the flatseal package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
+# SPDX-FileCopyrightText: 2026 Heimen Stoffels <vistausss@fastmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-11 11:26-0300\n"
-"PO-Revision-Date: 2026-05-15 17:54+0200\n"
+"PO-Revision-Date: 2026-12-13 10:36+0100\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
-"Language-Team: \n"
+"Language-Team: Dutch\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. TRANSLATORS: Don't translate this text
 #: data/com.github.tchx84.Flatseal.desktop.in:3
@@ -306,23 +305,20 @@ msgid "List of well-known sockets available in the sandbox"
 msgstr "Lijst met bekende sockets die beschikbaar zijn in de sandbox"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "Usb-apparaten"
+msgstr "Goedgekeurde apparaten"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "bijv. vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "Usb-apparaten"
+msgstr "Geblokkeerde apparaten"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "Lijst met apparaten die beschikbaar zijn in de sandbox"
+msgstr "Lijst met apparaten die beschikbaar zijn via het portaal"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -639,9 +635,8 @@ msgid "Main Menu"
 msgstr "Hoofdmenu"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "Geen wijzigingen aangebracht aan deze toepassing"
+msgstr "Alleen gewijzigde toepassingen tonen"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."
