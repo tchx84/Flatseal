@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-11 11:26-0300\n"
-"PO-Revision-Date: 2026-05-16 09:03+0200\n"
+"PO-Revision-Date: 2026-12-13 08:44+0100\n"
 "Last-Translator: Åke Engelbrektson <eson@svenskasprakfiler.se>\n"
 "Language-Team: \n"
 "Language: sv\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Geany / PoHelper 2.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #. TRANSLATORS: Don't translate this text
 #: data/com.github.tchx84.Flatseal.desktop.in:3
@@ -305,23 +305,20 @@ msgid "List of well-known sockets available in the sandbox"
 msgstr "Lista över välkända uttag som finns i sandlådan"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "USB-enheter"
+msgstr "Tillåtna enheter"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "t.ex. vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "USB-enheter"
+msgstr "Blockerade enheter"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "Lista över enheter som är tillgängliga i sandlådan"
+msgstr "Lista över USB-enheter tillgängliga via portalen"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -638,9 +635,8 @@ msgid "Main Menu"
 msgstr "Huvudmeny"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "Inga ändringar gjorda för det här programmet"
+msgstr "Visa endast ändrade program"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."
