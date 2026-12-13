@@ -2,21 +2,22 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the flatseal package.
 # Kukuh Syafaat <kukuhsyafaat@gnome.org>, 2020-2023.
+# Kukuh Syafaat <kukuh@syafaat.id>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-11 11:26-0300\n"
-"PO-Revision-Date: 2023-09-23 16:22+0700\n"
-"Last-Translator: Kukuh Syafaat <kukuhsyafaat@gnome.org>\n"
+"PO-Revision-Date: 2026-12-13 10:30+0700\n"
+"Last-Translator: Kukuh Syafaat <kukuh@syafaat.id>\n"
 "Language-Team: \n"
 "Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural= n!=1;\n"
-"X-Generator: Poedit 3.3.1\n"
+"X-Generator: Poedit 3.4.2\n"
 
 #. TRANSLATORS: Don't translate this text
 #: data/com.github.tchx84.Flatseal.desktop.in:3
@@ -30,9 +31,8 @@ msgid "Manage Flatpak permissions"
 msgstr "Pengelola izin untuk Flatpak"
 
 #: data/com.github.tchx84.Flatseal.desktop.in:14
-#, fuzzy
 msgid "seal;sandbox;override;"
-msgstr "seal;sandbox;"
+msgstr "segel;kotak pasir;penimpaan;"
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:12
 msgid ""
@@ -44,15 +44,15 @@ msgstr ""
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:21
 msgid "The Flatseal main window"
-msgstr ""
+msgstr "Jendela utama Flatseal"
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:25
 msgid "Flatseal showing filesystem permissions"
-msgstr ""
+msgstr "Flatseal menampilkan izin sistem berkas"
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:29
 msgid "Flatseal showing global overrides"
-msgstr ""
+msgstr "Flatseal menampilkan penimpaan menyeluruh"
 
 #. TRANSLATORS: Don't translate this text
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:35
@@ -165,7 +165,7 @@ msgstr "Berkas lainnya"
 
 #: src/models/filesystemsOther.js:42
 msgid "e.g. ~/games:ro, xdg-pictures, etc"
-msgstr "misalnya ~/games:ro, xdg-pictures, dll"
+msgstr "mis. ~/games:ro, xdg-pictures, dll"
 
 #: src/models/persistent.js:37
 msgid "Files"
@@ -173,7 +173,7 @@ msgstr "Berkas"
 
 #: src/models/persistent.js:40
 msgid "e.g. .thunderbird"
-msgstr "misalnya .thunderbird"
+msgstr "mis. .thunderbird"
 
 #: src/models/persistent.js:62
 msgid "List of homedir-relative paths created in the sandbox"
@@ -205,7 +205,7 @@ msgstr "Dapat mendengarkan mikrofon Anda"
 
 #: src/models/portals.js:148
 msgid "Speakers"
-msgstr "Speaker"
+msgstr "Pengeras Suara"
 
 #: src/models/portals.js:150
 msgid "Can play sounds to your speakers"
@@ -286,7 +286,7 @@ msgstr "Agen Secure Shell"
 
 #: src/models/sockets.js:86
 msgid "Smart cards"
-msgstr "Kartu pintar (Smart card)"
+msgstr "Kartu pintar"
 
 #: src/models/sockets.js:93
 msgid "Printing system"
@@ -298,30 +298,27 @@ msgstr "Direktori Agen GPG"
 
 #: src/models/sockets.js:107
 msgid "Inherit Wayland socket"
-msgstr ""
+msgstr "Mewarisi soket Wayland"
 
 #: src/models/sockets.js:132
 msgid "List of well-known sockets available in the sandbox"
 msgstr "Daftar soket yang tersedia di sandbox"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "Perangkat USB"
+msgstr "Perangkat yang diizinkan"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "mis. vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "Perangkat USB"
+msgstr "Perangkat yang diblokir"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "Daftar perangkat yang tersedia di sandbox"
+msgstr "Daftar perangkat USB yang dapat diakses melalui portal"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -329,7 +326,7 @@ msgstr "Variabel"
 
 #: src/models/variables.js:43
 msgid "e.g. GTK_DEBUG=interactive"
-msgstr "misalnya GTK_DEBUG=interactive"
+msgstr "mis. GTK_DEBUG=interactive"
 
 #: src/models/variables.js:73
 msgid "List of variables exported to the application"
@@ -372,7 +369,7 @@ msgstr "Tampilkan aplikasi dalam manajer perangkat lunak"
 
 #: src/widgets/detailsButton.js:109
 msgid "No software manager found"
-msgstr "Tidak ditemukan manajer perangkat lunak"
+msgstr "Tidak ada manajer perangkat lunak yang ditemukan"
 
 #: src/widgets/globalRow.ui:7 src/widgets/globalInfoViewer.ui:21
 msgid "All Applications"
@@ -508,7 +505,7 @@ msgstr "Dapat membuat, memodifikasi dan membaca: %s"
 #: src/widgets/pathRow.js:67
 #, javascript-format
 msgid "Can't read: %s"
-msgstr "Tidak bisa membaca: %s"
+msgstr "Tidak dapat membaca: %s"
 
 #: src/widgets/pathRow.js:68
 #, javascript-format
@@ -638,9 +635,8 @@ msgid "Main Menu"
 msgstr "Menu Utama"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "Tidak ada perubahan pada aplikasi ini"
+msgstr "Hanya menampilkan aplikasi yang berubah"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."
