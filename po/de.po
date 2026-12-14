@@ -2,22 +2,22 @@
 # Copyright (C) 2020 THE flatseal'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the flatseal package.
 # Tim Rieck <tim.rieck@gmail.com>, 2020.
-# Philipp Kiemle <l10n@prly.mozmail.com>, 2022-2025.
+# Philipp Kiemle <l10n.daphipz@fastmail.de> 2022-2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-11 11:26-0300\n"
-"PO-Revision-Date: 2025-09-15 20:15+0200\n"
-"Last-Translator: Philipp Kiemle <l10n@prly.mozmail.com>\n"
+"PO-Revision-Date: 2026-12-14 14:24+0100\n"
+"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: none\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.7\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #. TRANSLATORS: Don't translate this text
 #: data/com.github.tchx84.Flatseal.desktop.in:3
@@ -39,7 +39,7 @@ msgid ""
 "Flatseal is a graphical utility to review and modify permissions from your "
 "Flatpak applications."
 msgstr ""
-"Flatseal ist ein grafisches Dienstprogramm zum Überprüfen und Ändern von "
+"Flatseal ist ein grafisches Dienstprogramm zur Überprüfung und Änderung von "
 "Basisberechtigungen Ihrer Flatpak-Anwendungen."
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:21
@@ -85,7 +85,7 @@ msgstr "Liste bekannter Namen im Sitzungsbus"
 
 #: src/models/systemBus.js:73
 msgid "List of well-known names on the system bus"
-msgstr "Liste bekannter Namen auf dem Systembus"
+msgstr "Liste bekannter Namen im Systembus"
 
 #: src/models/devices.js:37
 msgid "GPU acceleration"
@@ -121,7 +121,7 @@ msgstr "Entwicklungs-Systemaufrufe (z. B. ptrace)"
 
 #: src/models/features.js:44
 msgid "Programs from other architectures"
-msgstr "Programme anderer Architekturen"
+msgstr "Anwendungen anderer Architekturen"
 
 #: src/models/features.js:51
 msgid "Bluetooth"
@@ -305,23 +305,20 @@ msgid "List of well-known sockets available in the sandbox"
 msgstr "Liste der in der Sandbox verfügbaren Sockets"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "USB-Geräte"
+msgstr "Erlaubte Geräte"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "z. B. vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "USB-Geräte"
+msgstr "Blockierte Geräte"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "Liste der in der Sandbox verfügbaren Geräte"
+msgstr "Liste der über das Portal zugänglichen USB-Geräte"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -638,9 +635,8 @@ msgid "Main Menu"
 msgstr "Hauptmenü"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "An dieser Anwendung wurden keine Änderungen vorgenommen"
+msgstr "Nur geänderte Anwendungen anzeigen"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."
