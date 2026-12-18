@@ -31,9 +31,8 @@ msgid "Manage Flatpak permissions"
 msgstr "Un gestore di permessi per Flatpak"
 
 #: data/com.github.tchx84.Flatseal.desktop.in:14
-#, fuzzy
 msgid "seal;sandbox;override;"
-msgstr "permessi;seal;sandbox;"
+msgstr "permessi;seal;sandbox;override;sostituzioni;"
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:12
 msgid ""
@@ -45,15 +44,15 @@ msgstr ""
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:21
 msgid "The Flatseal main window"
-msgstr ""
+msgstr "La finestra principale di Flatseal"
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:25
 msgid "Flatseal showing filesystem permissions"
-msgstr ""
+msgstr "Flatseal che mostra i permessi del file system"
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:29
 msgid "Flatseal showing global overrides"
-msgstr ""
+msgstr "Flatseal che mostra le sostituzioni globali"
 
 #. TRANSLATORS: Don't translate this text
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:35
@@ -299,30 +298,27 @@ msgstr "Directory degli agenti GPG"
 
 #: src/models/sockets.js:107
 msgid "Inherit Wayland socket"
-msgstr ""
+msgstr "Eredita il socket Wayland"
 
 #: src/models/sockets.js:132
 msgid "List of well-known sockets available in the sandbox"
 msgstr "Elenco di socket noti disponibili nella sandbox"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "Dispositivi USB"
+msgstr "Dispositivi consentiti"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "ad es. vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "Dispositivi USB"
+msgstr "Dispositivi bloccati"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "Elenco dei dispositivi disponibili nella sandbox"
+msgstr "Elenco dei dispositivi USB accessibili tramite il portale"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -639,9 +635,8 @@ msgid "Main Menu"
 msgstr "Menù principale"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "Nessuna modifica apportata a questa applicazione"
+msgstr "Mostra solo le applicazioni modificate"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."
