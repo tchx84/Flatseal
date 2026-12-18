@@ -31,9 +31,8 @@ msgid "Manage Flatpak permissions"
 msgstr "Gérez les autorisations Flatpak"
 
 #: data/com.github.tchx84.Flatseal.desktop.in:14
-#, fuzzy
 msgid "seal;sandbox;override;"
-msgstr "seal;bac à sable;sandbox;autorisations;"
+msgstr "seal;sandbox;bac à sable;override;autorisations;"
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:12
 msgid ""
@@ -309,23 +308,20 @@ msgid "List of well-known sockets available in the sandbox"
 msgstr "Liste des sockets connus disponibles dans le bac à sable"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "Périphériques USB"
+msgstr "Périphériques autorisés"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "ex. vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "Périphériques USB"
+msgstr "Périphériques bloqués"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "Liste des périphériques disponibles dans le bac à sable"
+msgstr "Liste des périphériques USB accessibles via le portail"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -643,9 +639,8 @@ msgid "Main Menu"
 msgstr "Menu principal"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "Aucune modification effectuée à cette application"
+msgstr "Afficher uniquement les applications modifiées"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."
