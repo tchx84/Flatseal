@@ -18,9 +18,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-imports.gi.versions.Gtk = '4.0';
-
-const {Gio, GLib, Gtk} = imports.gi;
+const {Gio, GLib} = imports.gi;
 
 const PermissionsIface = `
 <node xmlns:doc="http://www.freedesktop.org/dbus/1.0/doc.dtd">
@@ -148,8 +146,6 @@ class MockPermissionsStore {
         Gio.bus_unown_name(this._nameId);
     }
 }
-
-Gtk.init();
 
 const service = new MockPermissionsStore();
 
