@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: flatseal master\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-11 11:26-0300\n"
-"PO-Revision-Date: 2026-05-15 20:56+0800\n"
+"PO-Revision-Date: 2026-12-13 00:59+0800\n"
 "Last-Translator: Eric Zhang <ericxiang456@gmail.com>\n"
 "Language-Team: Chinese - China <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -31,9 +31,8 @@ msgid "Manage Flatpak permissions"
 msgstr "管理 Flatpak 权限"
 
 #: data/com.github.tchx84.Flatseal.desktop.in:14
-#, fuzzy
 msgid "seal;sandbox;override;"
-msgstr "seal;sandbox;封条;沙盒;"
+msgstr "seal;sandbox;override;封条;沙盒;覆盖;"
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:12
 msgid ""
@@ -304,23 +303,20 @@ msgid "List of well-known sockets available in the sandbox"
 msgstr "沙盒可提供的接口"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "USB 设备"
+msgstr "允许的设备"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "如 vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "USB 设备"
+msgstr "屏蔽的设备"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "沙盒中可提供的设备"
+msgstr "门户中可访问的 USB 设备"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -637,9 +633,8 @@ msgid "Main Menu"
 msgstr "主菜单"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "未对程序做任何更改"
+msgstr "只显示更改的应用程序"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."
