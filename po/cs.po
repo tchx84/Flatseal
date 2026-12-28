@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: flatseal\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-11 11:26-0300\n"
-"PO-Revision-Date: 2026-05-15 14:42+0200\n"
+"PO-Revision-Date: 2026-12-12 17:56+0100\n"
 "Last-Translator: Daniel Rusek <mail@asciiwolf.com>\n"
 "Language-Team: none\n"
 "Language: cs\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #. TRANSLATORS: Don't translate this text
 #: data/com.github.tchx84.Flatseal.desktop.in:3
@@ -305,23 +305,20 @@ msgid "List of well-known sockets available in the sandbox"
 msgstr "Seznam dobře známých soketů dostupných v sandboxu"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "Zařízení USB"
+msgstr "Povolená zařízení"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "např. vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "Zařízení USB"
+msgstr "Blokovaná zařízení"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "Seznam zařízení dostupných v sandboxu"
+msgstr "Seznam zařízení USB přístupných prostřednictvím portálu"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -638,9 +635,8 @@ msgid "Main Menu"
 msgstr "Hlavní nabídka"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "V této aplikaci nebyly provedeny žádné změny"
+msgstr "Zobrazit pouze změněné aplikace"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."
