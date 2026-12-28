@@ -645,7 +645,7 @@ msgstr "Menu principal"
 #: src/widgets/window.ui:65
 #, fuzzy
 msgid "Show only changed applications"
-msgstr "Aucune modification effectuée à cette application"
+msgstr "Afficher uniquement les applications modifiées"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."
