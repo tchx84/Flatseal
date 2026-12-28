@@ -285,8 +285,10 @@ var FlatpakPortalsModel = GObject.registerClass({
 
     updateFromProxyProperty(property, value) {
         const permission = this.getPermissions()[property];
+        const state = this._getStateForPermission(permission);
 
-        if (!this.isSupported(permission.table, permission.id))
+        /* Preserve the full record when only another permission changed. */
+        if (state === FlatpakPortalState.UNSUPPORTED || value === state)
             return;
 
         if (value === FlatpakPortalState.UNSET) {
@@ -308,22 +310,24 @@ var FlatpakPortalsModel = GObject.registerClass({
 
     updateProxyProperty(proxy) {
         Object.entries(this.getPermissions()).forEach(([property, permission]) => {
-            if (!this.isSupported(permission.table, permission.id)) {
-                proxy.set_property(property, FlatpakPortalState.UNSUPPORTED);
-                return;
-            }
-
-            const [appIds] = this.safeLookUp(permission.table, permission.id);
-
-            if (appIds === null)
-                proxy.set_property(property, FlatpakPortalState.UNSUPPORTED);
-            else if (!(this.appId in appIds))
-                proxy.set_property(property, FlatpakPortalState.UNSET);
-            else if (appIds[this.appId][0] === permission.allowed[0])
-                proxy.set_property(property, FlatpakPortalState.ALLOWED);
-            else
-                proxy.set_property(property, FlatpakPortalState.DISALLOWED);
+            proxy.set_property(property, this._getStateForPermission(permission));
         });
+    }
+
+    _getStateForPermission(permission) {
+        if (!this.isSupported(permission.table, permission.id))
+            return FlatpakPortalState.UNSUPPORTED;
+
+        const [appIds] = this.safeLookUp(permission.table, permission.id);
+
+        if (appIds === null)
+            return FlatpakPortalState.UNSUPPORTED;
+        if (!(this.appId in appIds))
+            return FlatpakPortalState.UNSET;
+        if (appIds[this.appId][0] === permission.allowed[0])
+            return FlatpakPortalState.ALLOWED;
+
+        return FlatpakPortalState.DISALLOWED;
     }
 
     backup() {
