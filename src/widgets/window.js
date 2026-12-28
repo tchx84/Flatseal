@@ -268,6 +268,9 @@ var FlatsealWindow = GObject.registerClass({
                     p.description,
                     p.permission,
                     p.value);
+                row.connect('state-changed', (_row, state) => {
+                    this._permissions.setOverride(p.property, state);
+                });
             }
 
             const context = row.get_style_context();

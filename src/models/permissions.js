@@ -404,6 +404,20 @@ var FlatpakPermissionsModel = GObject.registerClass({
         return list;
     }
 
+    /* Write a permission to the override as allowed, denied, or not at all */
+    setOverride(property, state) {
+        const model = Object.values(MODELS)
+            .find(m => property in m.getPermissions());
+
+        this._processPendingUpdates();
+        model.setOverride(property, state);
+
+        this._changesByUser += 1;
+        this._saveOverrides();
+        this._updateProperties();
+        this._updateStatusProperties();
+    }
+
     undo() {
         this._changesByUser += 1;
         const path = this._getOverridesPath();

@@ -99,8 +99,11 @@ var FlatpakSharedModel = GObject.registerClass({
 
         /* Determine if this value is an actual override */
 
-        /* Preserve previously negated overrides */
-        const matchesDefault = value === permission.value && !this._overrides.has(override);
+        /* Preserve previous overrides, even if they match the original value */
+        if (this._overrides.has(override))
+            return;
+
+        const matchesDefault = value === permission.value;
 
         const fromOriginals = this._originals.has(override);
         const fromGlobals = this._globals.has(override);
@@ -122,6 +125,19 @@ var FlatpakSharedModel = GObject.registerClass({
 
         /* It's an override */
         this._overrides.add(override);
+    }
+
+    /* state is 'allowed', 'denied' or 'default' (no override) */
+    setOverride(property, state) {
+        const {option} = this.getPermissions()[property];
+
+        this._overrides.delete(option);
+        this._overrides.delete(`!${option}`);
+
+        if (state === 'allowed')
+            this._overrides.add(option);
+        else if (state === 'denied')
+            this._overrides.add(`!${option}`);
     }
 
     static _isOverriden(set, permission) {
