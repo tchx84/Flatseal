@@ -308,23 +308,20 @@ msgid "List of well-known sockets available in the sandbox"
 msgstr "Lista dobrze znanych gniazd dostępnych w piaskownicy"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "Urządzenia USB"
+msgstr "Dozwolone urządzenia"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "np. vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "Urządzenia USB"
+msgstr "Zablokowane urządzenia"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "Lista urządzeń dostępnych w piaskownicy"
+msgstr "Lista urządzeń USB dostępnych przez Portal"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -642,9 +639,8 @@ msgid "Main Menu"
 msgstr "Menu główne"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "Nie dokonano zmian dla tej aplikacji"
+msgstr "Pokaż tylko zmienione aplikacje"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."

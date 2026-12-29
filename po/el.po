@@ -303,30 +303,27 @@ msgstr "Κατάλογοι του πράκτορα GPG"
 
 #: src/models/sockets.js:107
 msgid "Inherit Wayland socket"
-msgstr ""
+msgstr "Κληρονόμηση της υποδοχής Wayland"
 
 #: src/models/sockets.js:132
 msgid "List of well-known sockets available in the sandbox"
 msgstr "Λίστα των γνωστών υποδοχών που είναι διαθέσιμες στην απομόνωση"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "Συσκευές USB"
+msgstr "Επιτρεπόμενες συσκευές"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "π.χ. vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "Συσκευές USB"
+msgstr "Αποκλεισμένες συσκευές"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "Λίστα των συσκευών που είναι διαθέσιμες στην απομόνωσή"
+msgstr "Λίστα των συσκευών USB που είναι προσβάσιμες μέσω του Portal"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -644,9 +641,8 @@ msgid "Main Menu"
 msgstr "Κεντρικό μενού"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "Καμία αλλαγή σε αυτή την εφαρμογή"
+msgstr "Εμφάνιση μόνο των τροποποιημένων εφαρμογών"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."

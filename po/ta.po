@@ -304,23 +304,20 @@ msgid "List of well-known sockets available in the sandbox"
 msgstr "சாண்ட்பாக்ஸில் நன்கு அறியப்பட்ட சாக்கெட்டுகளின் பட்டியல்"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "USB சாதனங்கள்"
+msgstr "அனுமதிக்கப்பட்ட சாதனங்கள்"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "எ.கா. vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "USB சாதனங்கள்"
+msgstr "தடுக்கப்பட்ட சாதனங்கள்"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "சாண்ட்பாக்ஸில் கிடைக்கும் சாதனங்களின் பட்டியல்"
+msgstr "போர்டல் வழியாக அணுகக்கூடிய USB சாதனங்களின் பட்டியல்"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -637,9 +634,8 @@ msgid "Main Menu"
 msgstr "முதன்மை பட்டியல்"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "இந்த பயன்பாட்டில் எந்த மாற்றமும் செய்யப்படவில்லை"
+msgstr "மாற்றப்பட்ட பயன்பாடுகளை மட்டும் காட்டு"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."

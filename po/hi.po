@@ -298,30 +298,27 @@ msgstr "GPG-Agent निर्देशिकाएं"
 
 #: src/models/sockets.js:107
 msgid "Inherit Wayland socket"
-msgstr ""
+msgstr "Wayland सॉकेट विरासत में लें"
 
 #: src/models/sockets.js:132
 msgid "List of well-known sockets available in the sandbox"
 msgstr "सैंडबॉक्स में उपलब्ध जाने-माने सॉकेट की सूची"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "USB डिवाइस"
+msgstr "अनुमत डिवाइस"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "उदा. vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "USB डिवाइस"
+msgstr "अवरुद्ध डिवाइस"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "सैंडबॉक्स में उपलब्ध उपकरणों की सूची"
+msgstr "पोर्टल के माध्यम से सुलभ USB डिवाइस की सूची"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -638,9 +635,8 @@ msgid "Main Menu"
 msgstr "मुख्य मेनू"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "इस अनुप्रयोग में कोई बदलाव नहीं किया गया है"
+msgstr "केवल बदले गए अनुप्रयोग दिखाएं"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."

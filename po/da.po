@@ -30,9 +30,8 @@ msgid "Manage Flatpak permissions"
 msgstr "Administrer Flatpak tilladelser"
 
 #: data/com.github.tchx84.Flatseal.desktop.in:14
-#, fuzzy
 msgid "seal;sandbox;override;"
-msgstr "seal;sandbox;"
+msgstr "seal;sandbox;override;segl;sandkasse;tilsidesæt;"
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:12
 msgid ""
@@ -44,15 +43,15 @@ msgstr ""
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:21
 msgid "The Flatseal main window"
-msgstr ""
+msgstr "Flatseals hovedvindue"
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:25
 msgid "Flatseal showing filesystem permissions"
-msgstr ""
+msgstr "Flatseal der viser filsystemtilladelser"
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:29
 msgid "Flatseal showing global overrides"
-msgstr ""
+msgstr "Flatseal der viser globale tilsidesættelser"
 
 #. TRANSLATORS: Don't translate this text
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:35
@@ -299,30 +298,27 @@ msgstr "GPG-agent biblioteker"
 
 #: src/models/sockets.js:107
 msgid "Inherit Wayland socket"
-msgstr ""
+msgstr "Arv Wayland-fatning"
 
 #: src/models/sockets.js:132
 msgid "List of well-known sockets available in the sandbox"
 msgstr "Liste af velkendte fatninger tilgængelige for sandkassen"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "USB-enheder"
+msgstr "Tilladte enheder"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "f.eks. vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "USB-enheder"
+msgstr "Blokerede enheder"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "Liste af enheder tilgængelige i sandkassen"
+msgstr "Liste af USB-enheder tilgængelige gennem portalen"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -639,9 +635,8 @@ msgid "Main Menu"
 msgstr "Hovedmenu"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "Ingen ændringer lavet på denne applikation"
+msgstr "Vis kun ændrede applikationer"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."
