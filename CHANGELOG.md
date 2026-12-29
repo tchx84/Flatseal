@@ -3,7 +3,9 @@
 ## [unreleased]
 
 - Added support for USB devices allow and deny lists.
-- Added override indicator to applications list.
+- Added override indicator and filtering to applications list.
+- Added Chinese (Taiwan) translation.
+- Added Slovak translation.
 - Fixed crash from corrupted application metadata files.
 - Fixed crash from corrupted custom installation configurations.
 - Fixed crash from invalid applications release timestamps.
