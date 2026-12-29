@@ -302,23 +302,20 @@ msgid "List of well-known sockets available in the sandbox"
 msgstr "Danh sách socket nổi tiếng có sẵn trong sandbox"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "Thiết bị USB"
+msgstr "Thiết bị được phép"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "ví dụ: vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "Thiết bị USB"
+msgstr "Thiết bị bị chặn"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "Danh sách thiết bị có sẵn trong môi trường sandbox"
+msgstr "Danh sách thiết bị USB có thể truy cập qua Portal"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -635,9 +632,8 @@ msgid "Main Menu"
 msgstr "Menu chính"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "Chưa có thay đổi nào được thực hiện cho ứng dụng này"
+msgstr "Chỉ hiển thị ứng dụng đã thay đổi"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."

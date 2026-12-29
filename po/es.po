@@ -30,7 +30,7 @@ msgstr "Un administrador de permisos para Flatpak"
 
 #: data/com.github.tchx84.Flatseal.desktop.in:14
 msgid "seal;sandbox;override;"
-msgstr ""
+msgstr "seal;sandbox;override;sello;anulación;sobrescribir;"
 
 #: data/com.github.tchx84.Flatseal.metainfo.xml.in:12
 msgid ""
@@ -308,7 +308,7 @@ msgstr "Dispositivos permitidos"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "ej. vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
 msgid "Blocked devices"

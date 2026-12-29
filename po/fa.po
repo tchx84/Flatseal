@@ -303,23 +303,20 @@ msgid "List of well-known sockets available in the sandbox"
 msgstr "سیاههٔ سوکت‌های شناخته شدهٔ موجود در قرنطینه"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "دستگاه‌های یو‌اس‌بی"
+msgstr "افزاره‌های مجاز"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "چون vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "دستگاه‌های یو‌اس‌بی"
+msgstr "افزاره‌های مسدود"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "سیاههٔ افزاره‌های موجود در قرنطینه"
+msgstr "سیاههٔ افزاره‌های یو‌اس‌بی در دسترس از راه درگاه"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -636,9 +633,8 @@ msgid "Main Menu"
 msgstr "فهرست اصلی"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "هیچ تغییری در این برنامه داده نشده"
+msgstr "نمایش فقط برنامه‌های تغییر یافته"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."

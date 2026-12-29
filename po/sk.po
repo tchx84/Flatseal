@@ -633,9 +633,8 @@ msgid "Main Menu"
 msgstr "Hlavná ponuka"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "V tejto aplikácii neboli vykonané žiadne zmeny"
+msgstr "Zobraziť iba zmenené aplikácie"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."

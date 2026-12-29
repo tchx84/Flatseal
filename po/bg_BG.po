@@ -304,23 +304,20 @@ msgid "List of well-known sockets available in the sandbox"
 msgstr "Гнезда в ограничената среда"
 
 #: src/models/usb.js:39
-#, fuzzy
 msgid "Allowed devices"
-msgstr "USB устройства"
+msgstr "Разрешени устройства"
 
 #: src/models/usb.js:42 src/models/usb.js:49
 msgid "e.g. vnd:0123+dev:4567"
-msgstr ""
+msgstr "например vnd:0123+dev:4567"
 
 #: src/models/usb.js:46
-#, fuzzy
 msgid "Blocked devices"
-msgstr "USB устройства"
+msgstr "Блокирани устройства"
 
 #: src/models/usb.js:79
-#, fuzzy
 msgid "List of USB devices accessible through the portal"
-msgstr "Устройства в ограничената среда"
+msgstr "Достъпни USB устройства през портала"
 
 #: src/models/variables.js:40
 msgid "Variables"
@@ -637,9 +634,8 @@ msgid "Main Menu"
 msgstr "Основно меню"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "Не са направени промени по приложението"
+msgstr "Покажи само променените приложения"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."

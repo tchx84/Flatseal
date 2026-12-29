@@ -631,9 +631,8 @@ msgid "Main Menu"
 msgstr "主選單"
 
 #: src/widgets/window.ui:65
-#, fuzzy
 msgid "Show only changed applications"
-msgstr "未對此應用程式進行任何變更"
+msgstr "僅顯示已變更的應用程式"
 
 #: src/widgets/window.ui:86
 msgid "No applications found."
