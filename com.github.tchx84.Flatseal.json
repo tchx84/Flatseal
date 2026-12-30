@@ -30,6 +30,78 @@
             ]
         },
         {
+            "name": "libfyaml",
+            "buildsystem": "cmake-ninja",
+            "config-opts": [
+                "-DCMAKE_BUILD_TYPE=Release",
+                "-DBUILD_SHARED_LIBS=ON",
+                "-DBUILD_TESTING=OFF"
+            ],
+            "cleanup": [
+                "/bin",
+                "/include",
+                "/lib/pkgconfig",
+                "/share/man"
+            ],
+            "sources": [
+                {
+                    "type": "git",
+                    "url": "https://github.com/pantoniou/libfyaml.git",
+                    "tag": "v0.9.6",
+                    "commit": "1ed9bae3b1e5fc57e31a14a2ea12810fdf423473"
+                }
+            ]
+        },
+        {
+            "name": "libxmlb",
+            "buildsystem": "meson",
+            "config-opts": [
+                "-Dgtkdoc=false",
+                "-Dtests=false"
+            ],
+            "cleanup": [
+                "/include",
+                "/lib/pkgconfig",
+                "/libexec",
+                "/share/installed-tests"
+            ],
+            "sources": [
+                {
+                    "type": "git",
+                    "url": "https://github.com/hughsie/libxmlb.git",
+                    "tag": "0.3.30",
+                    "commit": "35e0ece96ae9438ccdfe9fca5f11c161e396a481"
+                }
+            ]
+        },
+        {
+            "name": "appstream",
+            "buildsystem": "meson",
+            "config-opts": [
+                "-Dgir=true",
+                "-Dstemming=false",
+                "-Dsystemd=false",
+                "-Dapidocs=false",
+                "-Dman=false",
+                "-Dbash-completion=false"
+            ],
+            "cleanup": [
+                "/bin",
+                "/include",
+                "/lib/pkgconfig",
+                "/share/gir-1.0",
+                "/share/installed-tests"
+            ],
+            "sources": [
+                {
+                    "type": "git",
+                    "url": "https://github.com/ximion/appstream.git",
+                    "tag": "v1.1.6",
+                    "commit": "c046aa7e28e1950d44874bc5bdfc2268a338255f"
+                }
+            ]
+        },
+        {
             "name": "flatseal",
             "buildsystem": "meson",
             "sources": [
