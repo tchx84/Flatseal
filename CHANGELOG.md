@@ -1,6 +1,6 @@
 # Changelog
 
-## [unreleased]
+## [2.5.0] - 2026-12-31
 
 - Added support for USB devices allow and deny lists.
 - Added override indicator and filtering to applications list.
